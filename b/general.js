@@ -6,14 +6,16 @@
   var state = { topic: '', project: '' };
   var lastProject = '';   /* проект, из карточки которого перешли к услуге */
 
-  function q(s) { return '„' + s + '“'; }
+  var T = C.t;
+  function q(s) { return T.q[0] + s + T.q[1]; }
+  function fill(str, pn, sn) { return str.replace('{p}', q(pn)).replace('{s}', q(sn)); }
   function compose(kind, project, service) {
     var pn = project ? C.projects[project] : '', sn = service ? C.services[service] : '';
-    if (kind === 'view') return { topic: 'Оглед · ' + pn, text: 'Здравейте! Искам да уговоря оглед в комплекс ' + q(pn) + '.\nДата и час — …\nЖелания на клиента — …' };
-    if (kind === 'select') return { topic: 'Подбор на имоти', text: 'Здравейте! Моля, подберете варианти за мой клиент.\nЛокация — …\nБюджет — …\nСрокове — …' };
+    if (kind === 'view') return { topic: T.viewTopic + ' · ' + pn, text: fill(T.viewText, pn, sn) };
+    if (kind === 'select') return { topic: T.selTopic, text: T.selText };
     if (kind === 'service') {
-      var extra = service === 'renovation' ? '\nМоля, изпратете примери на завършени работи.' : '\nМоля, разкажете повече за условията.';
-      return { topic: 'Услуга · ' + sn + (pn ? ' · ' + pn : ''), text: 'Здравейте! Интересувам се от услугата ' + q(sn) + (pn ? ' за проект ' + q(pn) : '') + '.' + extra };
+      var extra = service === 'renovation' ? T.renoExtra : T.svcExtra;
+      return { topic: T.svcTopic + ' · ' + sn + (pn ? ' · ' + pn : ''), text: fill(pn ? T.svcTextP : T.svcText, pn, sn) + extra };
     }
     return { topic: '', text: '' };
   }
@@ -25,14 +27,14 @@
     state.topic = c.topic; state.project = project || '';
     topicBox.hidden = !c.topic; topicT.textContent = c.topic;
     msg.value = c.text; updateMail();
-    if (project) { back.hidden = false; back.href = '#project-' + project; back.textContent = '← Обратно към ' + C.projects[project]; }
+    if (project) { back.hidden = false; back.href = '#project-' + project; back.textContent = '← ' + T.back + ' ' + C.projects[project]; }
     else back.hidden = true;
   }
   msg.addEventListener('input', updateMail);
   $('c-x').addEventListener('click', function () { state.topic = ''; topicBox.hidden = true; msg.value = ''; back.hidden = true; updateMail(); msg.focus(); });
   $('c-copy').addEventListener('click', function () {
-    var done = function () { $('c-copied').textContent = 'Текстът е копиран.'; };
-    var fail = function () { msg.focus(); msg.select(); $('c-copied').textContent = 'Текстът е маркиран: копирайте го с Ctrl+C.'; };
+    var done = function () { $('c-copied').textContent = T.copied; };
+    var fail = function () { msg.focus(); msg.select(); $('c-copied').textContent = T.selected; };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg.value).then(done, fail); else fail();
   });
   function goContacts() {
@@ -55,7 +57,7 @@
       lastProject = a.dataset.project;
       document.querySelectorAll('.tool .from').forEach(function (p) { p.hidden = true; });
       var tool = $(a.dataset.service), from = tool.querySelector('.from');
-      from.hidden = false; from.textContent = 'За проект: ' + C.projects[lastProject];
+      from.hidden = false; from.textContent = T.forProject + ' ' + C.projects[lastProject];
       document.querySelectorAll('.tool').forEach(function (t) { t.classList.toggle('hl', t === tool); });
       setTimeout(function () { tool.focus({ preventScroll: true }); }, 0);
     });
