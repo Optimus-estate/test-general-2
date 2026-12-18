@@ -149,3 +149,15 @@ a.sm[href*=instagram]{color:var(--mute);font-weight:600}
   .hero h1{font-size:27px}
   }
 @media(max-width:374px){.brand span{display:none}}
+@media(max-width:640px){
+  .hero .wrap{padding-bottom:22px}
+  .hero .who{font-size:14.5px}
+  .lead{font-size:16px;margin:10px 0 16px}
+  .acts{flex-wrap:nowrap;gap:16px}
+  .acts .btn{padding:0 18px;white-space:nowrap}
+  .acts .tlink{white-space:nowrap;font-size:15.5px}
+  .usp .wrap{column-gap:12px;padding-top:6px;padding-bottom:6px}
+  .usp-item,.usp-item:first-child,.usp-item:nth-child(4){padding:8px 0;font-size:14px;gap:8px}
+  .usp-icon{width:22px;height:22px;flex:none}
+}
+@media(max-width:360px){.acts{flex-wrap:wrap;gap:6px 16px}}
