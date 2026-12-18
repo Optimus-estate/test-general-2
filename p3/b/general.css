@@ -165,3 +165,28 @@ a.sm[href*=instagram]{color:var(--mute);font-weight:600}
 .terms dt{min-width:0;hyphens:auto}
 .terms dd{margin-left:auto}
 @media(max-width:520px){.brand small{display:none}}
+
+/* ── структура: тёмные шапка и подвал, светлая середина ── */
+.top{background:var(--ink);border-bottom:0;backdrop-filter:none;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.brand b{color:#fff}
+.brand small{color:var(--soft)}
+.lang a{color:var(--soft)}
+.lang a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.lang b{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff}
+.top .btn{box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.foot{border-top:0}
+.how{background:#fff;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.how .who{color:var(--sea)}
+.how .who::before{background:var(--sea)}
+.h2{color:var(--ink)}
+.step::before{background:var(--line)}
+.sn{background:#fff;border-color:var(--sea);color:var(--sea)}
+.step.dark .sn{background:var(--sea);color:#fff}
+.ss{color:var(--mute)}
+.new{background:var(--tint);color:var(--hov,var(--sea))}
+.cta{background:var(--tint);color:var(--ink);border:1px solid var(--line)}
+.cta p{color:var(--mute)}
+.cta .btn.sun{background-color:var(--sea);color:#fff;box-shadow:0 3px 0 var(--sea2),0 8px 18px rgba(0,0,0,.12)}
+.cta .btn.sun:hover{background-color:var(--sea2)}
+.cta .tlink.light{color:var(--sea)}
+.qr{color:var(--mute)}
