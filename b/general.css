@@ -140,9 +140,14 @@ a.sm[href*=instagram]{color:var(--mute);font-weight:600}
   .person .btn{grid-column:1/-1}
 }
 @media(max-width:360px){.btns{grid-template-columns:1fr}}
+@media(max-width:440px){
+  .top .wrap{gap:8px}
+  .brand{gap:8px}
+  .brand b{font-size:15px}
+  .lang a,.lang b{min-width:34px;font-size:14px}
+}
 @media(max-width:400px){
-  .brand span{display:none}
-  .lang a,.lang b{min-width:36px}
   .hero h1{font-size:27px}
   .hero-ph{height:120px}
 }
+@media(max-width:374px){.brand span{display:none}}
