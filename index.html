@@ -1,791 +1,388 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="bg">
 <head>
 <meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="robots" content="noindex,nofollow"/>
-<title>OPTIMUS ESTATE — Эксклюзивная недвижимость на побережье Болгарии</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>OPTIMUS ESTATE — Ексклузивни имоти на българското Черноморие</title>
+<meta name="robots" content="noindex"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Sofia+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0E2E36;--sea:#0B6B6B;--sea2:#095757;--sand:#F4F0E8;--line:#E2DCD0;--sun:#F2B544;--mute:#4C5F63;--soft:#B9CCCE}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',sans-serif;background:#fff;color:#1a1a1a}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font:17px/1.55 'Sofia Sans',system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 ul{list-style:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 68px}
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#A9B6C8}
-.h2{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:600;color:#1C2B4B;line-height:1.1;margin-top:10px}
-.ico{stroke:#A9B6C8;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3,.h2,.section-title,.cta-headline{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+svg{flex:none}
 
-/* HERO */
-.hero{background:url('g/hero-bg.jpg') center/cover no-repeat;color:#fff;min-height:440px}
-.hero-in{padding-top:36px;padding-bottom:56px}
-.hero-logo{height:120px;width:auto}
-.hero h1,.hero p{text-shadow:0 1px 8px rgba(0,0,0,.45)}
-.badge-h{display:inline-block;margin-top:40px;background:#A9B6C8;color:#1C2B4B;font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:6px 10px;border-radius:2px}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:50px;font-weight:600;line-height:1.05;text-transform:uppercase;margin-top:14px;letter-spacing:.5px}
-.hero p{margin-top:18px;max-width:640px;font-size:13px;line-height:1.55;color:#eef0f5}
-.hero p b{color:#EAEFF6;font-weight:600}
-.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.hb{display:inline-flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:12px 18px;border-radius:2px;background:#A9B6C8;color:#1C2B4B;border:1.5px solid #A9B6C8}
-.hb.ghost{background:rgba(14,24,48,.5);color:#fff;border-color:#fff}
+/* ПЕРВЫЙ ЭКРАН */
+.hero{position:relative;background:var(--ink) url('hero-bg.jpg') center/cover no-repeat;color:#fff}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,46,54,.94) 0%,rgba(14,46,54,.82) 42%,rgba(14,46,54,.25) 78%,rgba(14,46,54,.1) 100%)}
+.hero-in{position:relative;max-width:1240px;margin:0 auto;padding:22px 24px 64px;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.hero-logo{width:52px;height:52px;object-fit:contain;filter:invert(1)}
+.brand-name{font-weight:800;font-size:19px;letter-spacing:.02em}
+.brand-sub{font-size:14px;color:var(--soft)}
+.lang-sw{margin-left:auto;display:flex;gap:2px;background:rgba(255,255,255,.1);border-radius:10px;padding:3px}
+.lang-sw a,.lang-sw b{display:grid;place-items:center;min-width:44px;height:40px;border-radius:8px;font-size:15px;font-weight:700}
+.lang-sw a{color:var(--soft)}
+.lang-sw a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.lang-sw b{background:#fff;color:var(--ink)}
+.badge-h{display:inline-flex;align-items:center;gap:8px;margin-top:56px;font-size:16px;font-weight:700;color:var(--sun)}
+.badge-h::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--sun)}
+.hero h1{font-size:clamp(34px,4.4vw,58px);margin-top:14px;max-width:13em}
+.hero p{margin-top:18px;max-width:36em;font-size:19px;color:#DCE8E9}
+.hero p b{color:#fff;font-weight:700}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hb{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:10px;font-weight:800;font-size:17px;background:var(--sun);color:var(--ink);border:2px solid var(--sun);transition:background .15s}
+.hb:hover{background:#FFD27A}
+.hb.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.hb.ghost:hover{background:#fff;color:var(--ink)}
 
-/* USP */
-.usp{background:#fff;border-bottom:1px solid #EEE9DF}
-.usp .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:0 0}
-.usp-i{display:flex;gap:12px;padding:22px 24px;border-left:1px solid #EEE9DF;align-items:flex-start}
-.usp-i:first-child{border-left:none;padding-left:68px}
-.usp-i svg{width:20px;height:20px;flex-shrink:0;margin-top:2px}
-.usp-t{font-size:11.5px;font-weight:700;color:#1C2B4B}
-.usp-s{font-size:9.5px;color:#7c8190;margin-top:4px;line-height:1.4}
+/* ПРЕИМУЩЕСТВА */
+.usp-strip{max-width:1240px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.usp-item{display:flex;gap:12px;align-items:flex-start;padding:24px 18px;border-left:1px solid var(--line)}
+.usp-item:first-child{border-left:0;padding-left:0}
+.usp-icon{width:30px;height:30px}
+.usp-icon *{stroke:var(--sea)}
+.usp-label{font-size:15.5px;font-weight:700;line-height:1.35}
 
-/* SECTIONS */
-.sec{background:#FAF7F0;padding:42px 0 52px}
-.sec.white{background:#fff;padding:44px 0 56px}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:26px}
-.head .h2{margin-top:6px}
-.allprice{background:#1C2B4B;color:#fff;font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:12px 18px;border-radius:999px}
-
-/* CARDS */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(28,43,75,.08),0 6px 18px rgba(28,43,75,.05);display:flex;flex-direction:column}
-.ph{height:176px;overflow:hidden;background:#EEE9DF}
-.ph img{width:100%;height:100%;object-fit:cover}
-.cb{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.ct{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.ct h3{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:700;color:#1C2B4B;line-height:1.1}
-.loc{display:flex;align-items:center;gap:5px;font-size:10.5px;color:#7c8190;margin-top:6px}
-.loc svg{width:11px;height:11px;stroke:#D2673A;fill:none;stroke-width:2}
-.badge{font-size:9.5px;font-weight:700;padding:5px 8px;border-radius:4px;white-space:nowrap;margin-top:2px}
-.badge.top{background:#EDF1F7;color:#33405A}
-.badge.in{background:#E8ECF2;color:#1C2B4B}
-.card ul{margin-top:16px;display:flex;flex-direction:column;gap:7px}
-.card li{display:flex;gap:8px;font-size:11.5px;color:#2b3140;line-height:1.4}
-.card li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--ac);margin-top:6px;flex-shrink:0}
-.offer{margin-top:14px}
-.lbl{font-size:8.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#7c8190}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.tag{font-size:9px;font-weight:600;padding:4px 9px;border-radius:999px;border:1px solid var(--ac);color:var(--ac)}
-.tag.fill{background:var(--ac);color:#fff}
-.fee{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#7c8190;border-top:1px solid #EEE9DF;margin-top:auto;padding-top:12px}
-.fee b{color:#1C2B4B;font-weight:700;font-size:10.5px}
-.cb .offer + .fee{margin-top:16px}
-.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+/* ПРОЕКТЫ */
+.sec{background:var(--sand);padding:80px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.section-title{font-size:clamp(30px,3.4vw,44px)}
+.section-subtitle{color:var(--mute);margin-top:8px;font-size:18px}
+.btn-price{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 22px;border-radius:10px;background:var(--ink);color:#fff;font-weight:800;font-size:16.5px;transition:background .15s}
+.btn-price:hover{background:#18424C}
+.btn-price-icon,.btn-price-arrow{width:20px;height:20px}
+.btn-price-icon *{stroke:var(--sun)}
+.btn-price-divider{display:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .2s}
+.card:hover{box-shadow:0 14px 34px rgba(14,46,54,.12)}
+.ph{aspect-ratio:16/10;background:#F7F4EE;position:relative}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.apollon .ph img,.tarsis .ph img{object-fit:contain;padding:14px 22px;mix-blend-mode:multiply}
+.cb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.ct h3{font-size:27px;overflow-wrap:anywhere}
+.loc{display:flex;align-items:center;gap:6px;font-size:15.5px;font-weight:700;color:var(--sea);margin-top:6px}
+.loc svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2}
+.cb>ul{margin-top:14px;display:grid;gap:4px}
+.cb>ul li{position:relative;padding-left:18px;font-size:16px;color:var(--mute)}
+.cb>ul li::before{content:'';position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--sun)}
+.offer{margin-top:16px}
+.lbl{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:14px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--sand);color:var(--ink)}
+.tag.fill{background:var(--sea);color:#fff}
+.terms{margin-top:auto;padding-top:18px}
+.terms dl{border-top:1px solid var(--line)}
+.terms div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.terms dt{font-size:15px;color:var(--mute)}
+.terms dd{font-weight:800;font-size:16.5px;text-align:right;font-variant-numeric:tabular-nums}
+.terms .com dd{color:var(--sea)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
 .btns.one{grid-template-columns:1fr}
-.btn{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;padding:10px;border-radius:4px;border:1.5px solid var(--ac);transition:opacity .15s}
-.btn.pres{background:var(--ac);color:#fff}
-.btn.line{background:#fff;color:var(--ac);border-color:#E3B7A5}
-.btn:hover{opacity:.88}
-.apollon{--ac:#C2531C}.apollon .btn.line{border-color:#E8B8A0}
-.tarsis{--ac:#8E1B1B}.tarsis .btn.line{border-color:#E2B5B5}
-.belle{--ac:#0F4C75}.belle .btn.line{border-color:#B7CCDC}
-.pom{--ac:#1E5A52}.pom .btn.line{border-color:#B9D2CD}
-.central{--ac:#5A6B52}.central .btn.line{border-color:#C9D2C4}
-.pom .tag,.central .tag,.apollon .tag{border-color:#C9CDD8;color:#1C2B4B}
-.apollon .tag{border-color:#E9A98A;color:#C2531C}
-.tarsis .tag:not(.fill){border-color:#8E1B1B;color:#8E1B1B}
-.belle .tag:not(.fill){border-color:#0F4C75;color:#0F4C75}
-.central .tag{border-color:#C9CDD8;color:#1C2B4B}
-.pom .tag{border-color:#C9CDD8;color:#1C2B4B}
-.card.secm{--ac:#1C2B4B}
-.card.secm .btn.pres{background:#1C2B4B;border-color:#1C2B4B}
-.card.secm .tag{border-color:#C9CDD8;color:#1C2B4B}
-.card.secm li::before{background:#A9B6C8}
-.apollon li::before,.tarsis li::before,.belle li::before,.pom li::before,.central li::before{background:#D2673A}
-.tarsis li::before{background:#D2673A}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 14px;border-radius:10px;font-weight:800;font-size:16px;text-align:center;transition:background .15s,color .15s}
+.btn.pres{background:var(--sea);color:#fff}
+.btn.pres:hover{background:var(--sea2)}
+.btn.line{border:2px solid var(--sea);color:var(--sea)}
+.btn.line:hover{background:var(--sea);color:#fff}
+.ig{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin-top:6px;font-size:15px;font-weight:700;color:var(--mute)}
+.ig-slot{min-height:50px}
+.ig svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2}
+.ig svg circle[fill]{fill:currentColor}
+a.ig:hover{color:var(--sea);text-decoration:underline}
 
-/* TOOLS */
-.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.tool{background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(28,43,75,.08),0 6px 18px rgba(28,43,75,.05);padding:18px 18px 16px;display:flex;flex-direction:column;min-height:180px}
-.tool-ic{width:28px;height:28px;border-radius:50%;background:#EDF1F7;display:flex;align-items:center;justify-content:center}
-.tool-ic svg{width:14px;height:14px}
-.q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#7c8190;margin-top:14px}
-.tool-t{font-size:12px;font-weight:700;color:#1C2B4B;margin-top:8px}
-.tool-t.sm{line-height:1.3}
-.tool-s{font-size:10px;color:#5b6273;line-height:1.5;margin-top:6px}
-.chip{align-self:flex-start;margin-top:auto;font-size:8.5px;font-weight:700;color:#33405A;background:#EDF1F7;padding:4px 8px;border-radius:3px}
-.tool .tool-s + .chip{margin-top:auto}
-.tool-body{flex:1;display:flex;flex-direction:column;gap:0;margin-bottom:14px}
+/* ИНСТРУМЕНТЫ */
+.head{margin-bottom:28px}
+.eyebrow{font-size:16px;font-weight:700;color:var(--sea);display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--sun)}
+.h2{font-size:clamp(30px,3.4vw,44px);margin-top:8px}
+.head p{font-size:17px!important;color:var(--mute)!important;margin-top:10px!important}
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tool{background:#fff;border-radius:14px;padding:22px;border:1px solid var(--line);display:flex;flex-direction:column}
+.tool-ic{width:48px;height:48px;border-radius:12px;background:var(--sand);display:grid;place-items:center;margin-bottom:14px}
+.ico{width:24px;height:24px;stroke:var(--sea);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.q{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:18px;color:var(--mute);line-height:1.3}
+.tool-t{font-weight:800;font-size:18px;margin-top:10px}
+.tool-s{font-size:15.5px;color:var(--mute);margin-top:6px}
+.chip{align-self:flex-start;margin-top:auto;padding-top:14px}
+.chip{font-size:14px;font-weight:700;color:var(--sea)}
 
-/* STEPS */
-.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:26px}
-.sn{width:32px;height:32px;border-radius:50%;border:1.5px solid #A9B6C8;color:#1C2B4B;background:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
-.step.dark .sn{background:#1C2B4B;border-color:#1C2B4B;color:#fff}
-.st{font-size:11px;font-weight:700;color:#1C2B4B;margin-top:10px;line-height:1.3}
-.new{display:inline-block;background:#A9B6C8;color:#1C2B4B;font-size:7px;font-weight:800;letter-spacing:.5px;padding:2px 4px;border-radius:2px;margin-left:3px;vertical-align:middle}
-.ss{font-size:9.5px;color:#7c8190;line-height:1.45;margin-top:4px}
+/* КАК РАБОТИМ */
+.sec.white{background:var(--ink);color:#fff}
+.sec.white .eyebrow{color:var(--sun)}
+.sec.white .h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:40px}
+.step{position:relative;padding:30px 16px 0 0}
+.step::before{content:'';position:absolute;top:13px;left:0;right:0;height:2px;background:rgba(255,255,255,.2)}
+.sn{position:absolute;top:0;left:0;width:28px;height:28px;border-radius:50%;background:var(--ink);border:2px solid var(--sun);color:var(--sun);font-size:13px;font-weight:800;display:grid;place-items:center}
+.step.dark .sn{background:var(--sun);color:var(--ink)}
+.st{font-weight:800;font-size:17.5px;line-height:1.3;margin-top:12px}
+.ss{font-size:15px;color:#C9D8D9;margin-top:6px}
+.new{display:inline-block;font-size:12px;font-weight:800;background:var(--sun);color:var(--ink);border-radius:4px;padding:1px 6px;vertical-align:2px}
 
-/* CTA */
-.cta{background:#1C2B4B;color:#fff}
-.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-top:36px;padding-bottom:36px}
-.cta .eyebrow{font-size:9px}
-.cta h2{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:600;line-height:1.1;margin-top:10px}
-.cta p{font-size:12px;line-height:1.55;color:#dfe3ec;margin-top:14px;max-width:420px}
-.cta-r{display:flex;gap:18px;align-items:stretch}
-.cta-b{display:flex;flex-direction:column;gap:10px;justify-content:center}
-.cb1{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;padding:12px 22px;border-radius:2px;background:#A9B6C8;color:#1C2B4B;white-space:nowrap}
-.cb2{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;padding:11px 22px;border-radius:2px;border:1.5px solid #fff;color:#fff;white-space:nowrap}
-.qr{width:112px;height:112px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:8.5px;color:#9aa0ac;text-align:center}
+/* ВИДЕО */
+.cta-section{max-width:1240px;margin:64px auto;padding:44px 48px;border-radius:20px;background:linear-gradient(90deg,rgba(14,46,54,.96) 0%,rgba(14,46,54,.85) 60%,rgba(14,46,54,.6) 100%),url('cta-bg.jpg') center/cover;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.cta-headline{font-size:clamp(30px,3.2vw,42px)}
+.cta-sub{color:#DCE8E9;margin-top:10px;font-size:18px}
+.cta-link-box{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:52px;padding:0 22px;border-radius:10px;background:var(--sun);color:var(--ink);font-weight:800}
+.cta-link-box svg{stroke:var(--ink)}
+.cta-link-box:hover{background:#FFD27A}
+.cta-link-text{font-size:16px}
+.cta-hint{font-size:14.5px;color:var(--soft);margin-top:10px}
+.cta-right{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.cta-scan-text{font-size:15px;font-weight:700;color:#DCE8E9}
+.qr-box{background:#fff;padding:10px;border-radius:12px}
+.qr-box img{width:112px;height:112px}
 
-/* FOOTER */
-.foot{background:#fff;padding:44px 0 26px}
-.foot .eyebrow{color:#7c8190;font-size:9px;letter-spacing:1.4px}
-.people{display:flex;gap:90px;margin-top:20px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid #EEE9DF}
-.pn{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:#1C2B4B}
-.pp{display:block;font-size:11px;color:#2b3140;margin-top:4px}
-.msgs{display:flex;align-items:center;gap:12px;margin-top:12px}
-.wa{background:#0B8A43;color:#fff;font-size:9px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:8px 14px;border-radius:2px}
-.ml{font-size:9px;color:#5b6273;text-decoration:underline}
-.fc{text-align:center;padding-top:34px}
-.fc img{height:60px;width:auto;margin:0 auto}
-.fl{font-size:9.5px;color:#5b6273;margin-top:8px}
-.ig{display:inline-block;font-size:9px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#1C2B4B;text-decoration:underline;margin-top:8px}
-.cp{font-size:8.5px;color:#7c8190;margin-top:26px}
+/* ПОДВАЛ */
+.footer{background:var(--ink);color:#C9D8D9;padding:48px max(24px,calc((100% - 1192px)/2));display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:40px;font-size:16px}
+.footer-col-title{font-weight:800;color:#fff;font-size:17px;margin-bottom:14px;max-width:22em}
+.f-contact{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+.f-icon{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.f-icon svg{width:17px;height:17px;stroke:var(--sun);fill:none;stroke-width:1.8}
+.f-name,.f-label{font-size:14.5px;color:var(--soft)}
+.f-phone,.f-val{font-weight:800;color:#fff;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ig-footer{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:6px;font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:3px}
+.footer-right-text{font-size:16px}
+.footer-email-accent{margin-top:8px;font-weight:800;color:var(--sun)}
 
-@media(max-width:1000px){
-  .wrap{padding:0 28px}
-  .usp .wrap{grid-template-columns:1fr 1fr}
-  .usp-i,.usp-i:first-child{padding:18px 20px;border-left:none}
-  .grid{grid-template-columns:1fr 1fr}
-  .tools{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:repeat(4,1fr);row-gap:24px}
-  .cta .wrap{flex-direction:column;align-items:flex-start}
+@media(max-width:1100px){
+  .usp-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .usp-item:nth-child(4){border-left:0;padding-left:0}
+  .grid,.tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:32px}
+  .cta-section{margin:48px 24px}
+  .footer{grid-template-columns:1fr 1fr}
+  .footer>div:last-child{grid-column:1/-1}
 }
-@media(max-width:640px){
-  .wrap{padding:0 18px}
-  .hero h1{font-size:34px}
-  .hero{min-height:0}
-  .hero-logo{height:90px}
-  .h2{font-size:32px}
-  .usp .wrap{grid-template-columns:1fr}
+@media(max-width:700px){
+  body{font-size:16.5px}
+  .wrap,.usp-strip,.hero-in{padding-left:18px;padding-right:18px}
+  .hero::before{background:linear-gradient(180deg,rgba(14,46,54,.9) 0%,rgba(14,46,54,.84) 100%)}
+  .hero-in{padding-top:14px;padding-bottom:40px}
+  .top{flex-wrap:wrap}
+  .brand-sub{display:none}
+  .hero-logo{width:44px;height:44px}
+  .lang-sw a,.lang-sw b{min-width:40px;height:40px;font-size:14px}
+  .badge-h{margin-top:28px}
+  .hero p{font-size:17.5px}
+  .hero-btns{flex-direction:column}
+  .hb{width:100%}
+  .usp-strip{grid-template-columns:1fr 1fr;column-gap:16px;padding-top:8px;padding-bottom:8px}
+  .usp-item,.usp-item:first-child,.usp-item:nth-child(4){border-left:0;padding:14px 0}
+  .usp-item:last-child{grid-column:1/-1}
+  .usp-icon{width:26px;height:26px}
+  .usp-label{font-size:15px}
+  .sec{padding:52px 0}
+  .btn-price{width:100%;justify-content:center}
   .grid,.tools{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .cta-r{flex-direction:column}
-  .people{gap:30px}
+  .ig-slot{display:none}
+  .apollon .ph,.tarsis .ph{aspect-ratio:16/7}
+  .steps{grid-template-columns:1fr;margin-top:28px}
+  .step{padding:0 0 24px 44px}
+  .step::before{top:28px;bottom:0;left:13px;width:2px;height:auto;right:auto}
+  .step:last-child::before{display:none}
+  .st{margin-top:2px}
+  .cta-section{margin:40px 12px;padding:28px 20px;flex-direction:column;align-items:flex-start}
+  .cta-link-box{width:100%;justify-content:center}
+  .cta-right{flex-direction:row;text-align:left}
+  .footer{grid-template-columns:1fr;gap:28px;padding:40px 18px}
 }
-
-/* ── КАРТОЧКИ: оформление test-general, гамма general (тёмно-синий + золото) ── */
-.card{--ac:#1C2B4B}
-.card h3{color:#1C2B4B}
-.loc svg{stroke:#A9B6C8}
-.card li::before{background:#A9B6C8}
-.tag,.tarsis .tag:not(.fill),.belle .tag:not(.fill),.apollon .tag,.pom .tag,.central .tag,.card.secm .tag{border:1px solid #D8D2C2;color:#1C2B4B;background:#fff}
-.tag.fill,.tarsis .tag.fill,.belle .tag.fill{background:#EDF1F7;border:1px solid #A9B6C8;color:#33405A}
-.btn.pres,.card.secm .btn.pres{background:#1C2B4B;border-color:#1C2B4B;color:#fff}
-.btn.line,.apollon .btn.line,.tarsis .btn.line,.belle .btn.line,.pom .btn.line,.central .btn.line{background:#A9B6C8;border-color:#A9B6C8;color:#1C2B4B}
-.btn:hover{opacity:1;filter:brightness(1.08)}
-.fee b{color:#1C2B4B}
-.lbl{color:#7c8190}
-.ig{display:flex;justify-content:center;margin-top:10px;font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#1C2B4B}
-.ig svg{width:13px;height:13px;margin-right:6px;stroke:#7B889C;fill:none;stroke-width:1.8}
-.ig:hover{color:#7B889C}
-
-/* ── ШРИФТЫ (шкала как в презентациях) + ШАПКА-ПРЕИМУЩЕСТВА + ФУТЕР ── */
-.eyebrow,.foot .eyebrow,.cta .eyebrow{font-size:11px;letter-spacing:1.6px}
-.hero p{font-size:15px;max-width:680px}
-.badge-h{font-size:11px}
-.hb{font-size:12px;padding:13px 20px}
-.allprice{font-size:11px}
-.usp{background:#1C2B4B;border-bottom:3px solid #A9B6C8}
-.usp .wrap{gap:0}
-.usp-i{align-items:center;gap:14px;padding:26px 24px;border-left:1px solid rgba(169,182,200,.35)}
-.usp-i:first-child{padding-left:0;border-left:none}
-.usp-ic{width:44px;height:44px;border-radius:50%;border:1.5px solid #A9B6C8;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.usp-ic svg{width:21px;height:21px;fill:none;stroke:#EAEFF6;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.usp-t{font-size:15px;font-weight:700;color:#fff;line-height:1.25}
-.usp-s{font-size:12px;color:#C9CFDC;margin-top:3px;line-height:1.4}
-.ct h3{font-size:28px}
-.cb .offer + .fee{margin-top:auto}
-.offer{margin-bottom:16px}
-.loc{font-size:12px}
-.badge{font-size:11px;padding:5px 9px}
-.card li{font-size:14px}
-.lbl{font-size:11px}
-.tag{font-size:11.5px;padding:5px 10px}
-.fee{font-size:12.5px}
-.fee b{font-size:13px}
-.btn{font-size:13px;padding:11px}
-.q{font-size:15px}
-.tool-t{font-size:15px}
-.tool-s{font-size:13px}
-.chip{font-size:11px;padding:5px 9px}
-.st{font-size:14px}
-.ss{font-size:12px}
-.sn{font-size:12px}
-.new{font-size:9px;padding:2px 5px}
-.cta p{font-size:15px;max-width:460px}
-.cb1,.cb2{font-size:13px}
-.qr{font-size:11px}
-.foot .eyebrow{font-size:11px}
-.pn{font-size:26px}
-.pp{font-size:19px;font-weight:600;margin-top:6px}
-.msgs{gap:16px;margin-top:14px}
-.wa{display:inline-flex;align-items:center;gap:7px;background:#2D9B6F;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:none;padding:10px 18px}
-.wa svg{width:16px;height:16px;fill:#fff}
-.ml{font-size:14px;font-weight:600}
-.fl{font-size:14px}
-.ig{font-size:12px}
-.cp{font-size:11px}
-@media(max-width:1000px){.usp-i,.usp-i:first-child{padding:18px 20px;border-left:none}.usp .wrap{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.usp .wrap{grid-template-columns:1fr}.usp-i{padding:14px 0;border-top:1px solid rgba(169,182,200,.25)}.usp-i:first-child{border-top:none}.ct h3{font-size:27px}.pp{font-size:18px}}
-
-/* ══ СБОРКА: шапка и футер как в форме/general, карточки как в test-general ══ */
-body{background:#FAF7F2;display:flex;flex-direction:column;align-items:center}
-body > *{width:100%;max-width:1100px}
-.wrap{max-width:none;padding:0 32px}
-.sec{padding:30px 0 44px}
-.sec.white{padding:40px 0 48px}
-/* шапка */
-.hero{background:linear-gradient(180deg,rgba(10,20,40,.55) 0,rgba(10,20,40,0) 170px),url('g/hero-bg.jpg') center/cover no-repeat;min-height:400px}
-.hero-in{padding:28px 32px 40px}
-.brand{display:flex;align-items:center;gap:16px}
-.hero-logo{width:130px;height:130px;margin:-14px 0;object-fit:contain;filter:brightness(0) invert(1);flex-shrink:0}
-.brand-name{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#fff;line-height:1.1;text-shadow:0 1px 8px rgba(0,0,0,.4)}
-.brand-sub{font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#fff;margin-top:6px;text-shadow:0 1px 8px rgba(0,0,0,.7)}
-.badge-h{margin-top:34px}
-.hero h1{font-size:46px;max-width:760px}
-.hero p{max-width:620px}
-.hero p{display:inline-block;background:rgba(10,20,40,.62);border-left:3px solid #A9B6C8;padding:12px 18px;border-radius:0 4px 4px 0;max-width:640px;backdrop-filter:blur(2px);text-shadow:none}
-/* полоса преимуществ — как в general */
-.usp-strip{background:#fff;border-bottom:1px solid #EDE7DC;display:flex;align-items:flex-start;padding:22px 32px;overflow-x:auto}
-.usp-item{flex:1;min-width:110px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;gap:9px}
-.usp-icon{width:38px;height:38px;flex-shrink:0}
-.usp-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#1C2B4B;line-height:1.45;max-width:150px}
-/* заголовок раздела — как в general */
-.sec-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
-.section-title{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;text-transform:uppercase;color:#1C2B4B;line-height:1.1}
-.section-subtitle{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:#A9B6C8;text-transform:uppercase;margin-top:2px}
-.btn-price{display:inline-flex;align-items:center;gap:10px;background:#1C2B4B;border:1.5px solid #A9B6C8;border-radius:999px;padding:12px 22px 12px 18px;text-decoration:none;flex-shrink:0}
-.btn-price-icon{width:17px;height:17px;flex-shrink:0}
-.btn-price-divider{width:1px;height:18px;background:rgba(169,182,200,.5);flex-shrink:0}
-.btn-price-text{font-size:12px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;color:#fff}
-.btn-price-arrow{width:15px;height:15px;flex-shrink:0;transition:transform .15s ease}
-.btn-price:hover .btn-price-arrow{transform:translateX(3px)}
-.grid{gap:20px}
-.ct h3{font-size:26px}
-/* CTA и футер — как в general, шрифты по шкале */
-.cta-section{background:linear-gradient(rgba(10,20,40,.62),rgba(10,20,40,.62)),url('g/cta-bg.jpg') center/cover no-repeat;padding:36px 32px;display:flex;align-items:center;gap:32px}
-.cta-left{flex:1;min-width:0}
-.cta-headline{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:700;color:#fff;text-transform:uppercase;line-height:1.1;margin-bottom:12px}
-.cta-sub{font-size:15px;color:rgba(255,255,255,.88);line-height:1.6}
-.cta-link-box{display:inline-flex;align-items:center;gap:8px;background:#A9B6C8;padding:10px 18px;margin-top:16px;text-decoration:none}
-.cta-link-text{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#1C2B4B}
-.cta-hint{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:rgba(255,255,255,.7);margin-top:7px}
-.cta-right{display:flex;flex-direction:column;align-items:center;gap:10px;flex-shrink:0}
-.cta-scan-text{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#fff;text-align:center;line-height:1.4}
-.qr-box{width:104px;height:104px;background:#fff;padding:6px;flex-shrink:0}
-.qr-box img{width:100%;height:100%}
-.footer{background:#1C2B4B;padding:28px 32px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;align-items:start}
-.footer-col-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#A9B6C8;margin-bottom:14px;line-height:1.5}
-.f-contact{display:flex;align-items:flex-start;gap:9px;margin-bottom:12px}
-.f-icon{flex-shrink:0;margin-top:2px}
-.f-icon svg{width:18px;height:18px;stroke:#A9B6C8;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.f-name{font-size:15px;color:#fff;font-weight:600}
-.f-phone{font-size:15px;color:rgba(255,255,255,.88)}
-.f-label{font-size:11px;color:rgba(255,255,255,.6);margin-bottom:2px}
-.f-val{font-size:14px;color:#fff}
-.ig-footer{display:inline-flex;align-items:center;gap:7px;border:1px solid #A9B6C8;padding:8px 12px;background:transparent;text-decoration:none;margin-top:6px}
-.ig-footer svg{width:15px;height:15px}
-.ig-footer-text{font-size:11px;font-weight:700;color:#A9B6C8;text-transform:uppercase;letter-spacing:.5px}
-.footer-right-text{font-size:13px;color:rgba(255,255,255,.88);line-height:1.6}
-.footer-email-accent{color:#A9B6C8;font-size:14px;margin-top:6px}
-@media(max-width:1000px){.wrap{padding:0 24px}.usp-strip{padding:18px 20px}.footer{grid-template-columns:1fr 1fr}.footer>div:last-child{grid-column:1/-1}.cta-section{flex-direction:column;align-items:flex-start;padding:28px 24px}.cta-right{flex-direction:row;gap:16px}}
-@media(max-width:640px){
- .wrap{padding:0 16px}.hero-in{padding:20px 16px 28px}.hero{min-height:0}
- .hero-logo{width:84px;height:84px;margin:-8px 0}.brand-name{font-size:22px;letter-spacing:1.4px}.brand-sub{font-size:10px;letter-spacing:2px}
- .badge-h{margin-top:24px}.hero h1{font-size:30px}
- .usp-strip{padding:16px 8px;flex-wrap:wrap;overflow:visible;row-gap:16px}.usp-item{flex:0 0 33.33%;min-width:0;padding:0 6px}.usp-label{font-size:10px}.hero{background:linear-gradient(rgba(10,20,40,.35),rgba(10,20,40,.35)),url('g/hero-bg.jpg') 25% center/cover no-repeat}
- .section-title{font-size:26px}.section-subtitle{font-size:20px}
- .footer{grid-template-columns:1fr;padding:22px 16px;gap:20px}.footer>div:last-child{grid-column:auto}
- .cta-headline{font-size:28px}.cta-right{flex-direction:column;align-items:flex-start}
+@media(max-width:360px){
+  .lang-sw a,.lang-sw b{min-width:34px}
+  .brand-name{font-size:17px}
+  .btns{grid-template-columns:1fr}
 }
-.ig{font-size:12px;margin-top:12px;text-decoration:none}
-.ig svg{width:15px;height:15px;margin-right:6px;stroke:#7B889C;fill:none;stroke-width:1.8}
-.ig-slot{visibility:hidden}
-.card .ig{display:flex;align-items:center;justify-content:center;border:1.5px solid #A9B6C8;border-radius:4px;background:#fff;padding:9px 10px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.4px;color:#1C2B4B;text-decoration:none;transition:filter .15s}
-.card a.ig:hover{filter:brightness(.96);color:#1C2B4B}
-
-/* ── Акцент: серебро + стеклянные 3D-кнопки ── */
-.eyebrow,.section-subtitle{color:#5C6A82}
-.footer-col-title,.footer-email-accent,.ig-footer-text{color:#EAEFF6}
-.btn{position:relative;isolation:isolate;overflow:hidden;border-radius:14px;font-weight:800;letter-spacing:.4px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
-.btn::before{content:"";position:absolute;left:6%;right:6%;top:2px;height:46%;border-radius:12px 12px 40% 40%/12px 12px 18px 18px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.08));pointer-events:none;z-index:-1}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn:active{transform:translateY(1px)}
-.btn.pres,.card.secm .btn.pres{color:#fff;border:1px solid rgba(255,255,255,.35);background:linear-gradient(180deg,rgba(70,98,160,.92) 0%,rgba(28,43,75,.94) 55%,rgba(16,26,48,.96) 100%);text-shadow:0 1px 2px rgba(0,0,0,.45);box-shadow:0 10px 20px rgba(28,43,75,.40),0 2px 5px rgba(28,43,75,.30),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -4px 8px rgba(0,0,0,.35)}
-.btn.line,.apollon .btn.line,.tarsis .btn.line,.belle .btn.line,.pom .btn.line,.central .btn.line{color:#14233f;border:1px solid rgba(255,255,255,.7);background:linear-gradient(180deg,rgba(238,243,250,.98) 0%,rgba(169,182,200,.98) 60%,rgba(123,136,156,.98) 100%);text-shadow:0 1px 0 rgba(255,255,255,.5);box-shadow:0 10px 20px rgba(123,136,156,.45),0 2px 5px rgba(123,136,156,.35),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -4px 8px rgba(123,136,156,.35)}
-
-/* ── Стекло: остальные кнопки ── */
-.gloss{position:relative;isolation:isolate;overflow:hidden}
-.btn-price,.hb,.cb1,.cb2,.card .ig,.ig-footer{position:relative;isolation:isolate;overflow:hidden;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
-.btn-price::before,.hb::before,.cb1::before,.cb2::before,.card .ig::before,.ig-footer::before{content:"";position:absolute;left:6%;right:6%;top:2px;height:46%;border-radius:12px 12px 40% 40%/12px 12px 18px 18px;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,255,255,.06));pointer-events:none;z-index:-1}
-.btn-price:hover,.hb:hover,.cb1:hover,.cb2:hover,.card a.ig:hover,.ig-footer:hover{transform:translateY(-2px);filter:brightness(1.06)}
-/* Общий прайс: тёмное стекло, как «Презентация» */
-.btn-price{border-radius:999px;border:1px solid rgba(255,255,255,.35);background:linear-gradient(180deg,rgba(70,98,160,.92) 0%,rgba(28,43,75,.94) 55%,rgba(16,26,48,.96) 100%);box-shadow:0 10px 20px rgba(28,43,75,.40),0 2px 5px rgba(28,43,75,.30),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -4px 8px rgba(0,0,0,.35)}
-.btn-price::before{border-radius:999px 999px 40% 40%/14px 14px 12px 12px}
-.btn-price-divider{background:rgba(255,255,255,.35)}
-/* Смотреть объекты: серебряное стекло, как «Прайс» */
-.hb,.cb1{border-radius:14px;border:1px solid rgba(255,255,255,.7);color:#14233f;font-weight:800;background:linear-gradient(180deg,rgba(238,243,250,.98) 0%,rgba(169,182,200,.98) 60%,rgba(123,136,156,.98) 100%);text-shadow:0 1px 0 rgba(255,255,255,.5);box-shadow:0 10px 20px rgba(123,136,156,.45),0 2px 5px rgba(123,136,156,.35),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -4px 8px rgba(123,136,156,.35)}
-/* Стать партнёром / Смотреть видео: матовое стекло поверх фото */
-.hb.ghost,.cb2{color:#fff;border:1px solid rgba(255,255,255,.55);background:linear-gradient(180deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,.10) 100%);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);text-shadow:0 1px 3px rgba(0,0,0,.5);box-shadow:0 10px 22px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -3px 8px rgba(255,255,255,.12)}
-.cb2{border-radius:14px}
-/* Смотреть в Instagram: светлое стекло с серебряным ободком */
-.card .ig{border-radius:14px;border:1px solid rgba(169,182,200,.9);background:linear-gradient(180deg,#FFFFFF 0%,#EDF1F7 100%);color:#1C2B4B;font-weight:800;box-shadow:0 6px 14px rgba(123,136,156,.30),inset 0 1px 0 #fff,inset 0 -3px 6px rgba(123,136,156,.25)}
-.ig-footer{border-radius:14px;border:1px solid rgba(255,255,255,.45);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 18px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.55);padding:10px 14px}
-.ig-footer-text{color:#fff}
-
-
-/* ── Переключатель языков ── */
-.hero-in{position:relative}
-.lang-sw{position:absolute;top:24px;right:32px;z-index:5;display:flex;gap:2px;padding:4px;border-radius:14px;border:1px solid rgba(255,255,255,.5);background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 16px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.6);font-family:'Inter',sans-serif}
-.lang-sw a,.lang-sw b{font-size:12px;font-weight:800;letter-spacing:.5px;padding:6px 10px;border-radius:10px;color:#fff;text-decoration:none;text-shadow:0 1px 3px rgba(0,0,0,.5)}
-.lang-sw b{background:linear-gradient(180deg,#EEF3FA,#A9B6C8);color:#14233f;text-shadow:none;box-shadow:inset 0 1px 0 #fff}
-.lang-sw a:hover{background:rgba(255,255,255,.22)}
-@media(max-width:640px){.lang-sw{position:static;align-self:flex-end;width:max-content;margin:0 0 12px auto}.lang-sw a,.lang-sw b{padding:5px 8px;font-size:11px}}
-
-/* Ссылка на видео: стеклянная кнопка */
-.cta-link-box{position:relative;isolation:isolate;overflow:hidden;border-radius:14px;border:1px solid rgba(255,255,255,.7);background:linear-gradient(180deg,rgba(238,243,250,.98) 0%,rgba(169,182,200,.98) 60%,rgba(123,136,156,.98) 100%);box-shadow:0 10px 20px rgba(0,0,0,.35),0 2px 5px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -4px 8px rgba(123,136,156,.35);transition:transform .15s ease,filter .15s ease}
-.cta-link-box::before{content:"";position:absolute;left:6%;right:6%;top:2px;height:46%;border-radius:12px 12px 40% 40%/12px 12px 18px 18px;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,255,255,.06));pointer-events:none;z-index:-1}
-.cta-link-box:hover{transform:translateY(-2px);filter:brightness(1.06)}
-.cta-link-text{color:#14233f;font-weight:800;text-shadow:0 1px 0 rgba(255,255,255,.5)}
-.cta-link-box svg{stroke:#14233f}
-@media(max-width:640px){.cta-link-text{font-size:12px;letter-spacing:.3px}}
-
-/* ═══ Слои удобства (поверх вида general; палитра и кнопки прежние) ═══ */
-.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.sec,#contacts{scroll-margin-top:56px}
-#tools,#how-formats{scroll-margin-top:60px}
-:focus-visible{outline:3px solid #1C2B4B;outline-offset:2px}
-.hero :focus-visible,.cta-section :focus-visible,.footer :focus-visible,.fab:focus-visible,dialog.sh .gb:focus-visible{outline-color:#fff}
-
-/* минимальные размеры шрифтов: 12 px и выше */
-.eyebrow,.foot .eyebrow,.cta .eyebrow,.badge-h,.lbl,.badge,.cta-hint,.footer-col-title,.f-label,.ig-footer-text,.usp-label,.chip{font-size:12px}
-.new{font-size:12px;padding:1px 5px}
-.btn{min-height:44px;font-size:14px}
-.hb,.cb1,.cb2{min-height:44px}
-
-/* липкая навигация */
-.snav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:4px;padding:6px 12px;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #EDE7DC;overflow-x:auto;scrollbar-width:none}
-.snav::-webkit-scrollbar{display:none}
-.snav a{display:inline-flex;align-items:center;min-height:40px;padding:0 11px;border-radius:999px;font-size:13px;font-weight:700;color:#1C2B4B;white-space:nowrap}
-.snav a:hover{background:#EDF1F7}
-.snav a.on{background:#1C2B4B;color:#fff}
-.snav-cta{margin-left:auto;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:linear-gradient(180deg,rgba(70,98,160,.92),rgba(28,43,75,.94) 55%,rgba(16,26,48,.96));color:#fff;font:700 13px 'Inter',sans-serif;cursor:pointer;white-space:nowrap;box-shadow:0 4px 10px rgba(28,43,75,.3)}
-
-/* плавающая кнопка «Связаться» (телефон) */
-.fab{display:none;position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:45;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:16px;border:1px solid rgba(255,255,255,.4);background:linear-gradient(180deg,rgba(70,98,160,.96),rgba(28,43,75,.97) 55%,rgba(16,26,48,.98));color:#fff;font:800 15px 'Inter',sans-serif;cursor:pointer;box-shadow:0 10px 22px rgba(28,43,75,.45),inset 0 1px 0 rgba(255,255,255,.4);transition:opacity .2s,transform .2s}
-.fab.off{opacity:0;pointer-events:none;transform:translateY(10px)}
-@media(max-width:900px){.fab{display:inline-flex}.snav-cta{display:none}.snav{justify-content:center;gap:0}.snav a{padding:0 9px}}
-
-/* стеклянные кнопки мессенджеров */
-.gb{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.45);font:800 14px 'Inter',sans-serif;color:#fff;cursor:pointer;text-shadow:0 1px 2px rgba(0,0,0,.3);position:relative;isolation:isolate;overflow:hidden;transition:transform .15s,filter .15s}
-.gb::before{content:"";position:absolute;left:6%;right:6%;top:2px;height:46%;border-radius:10px 10px 40% 40%/10px 10px 16px 16px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.06));pointer-events:none;z-index:-1}
-.gb:hover{transform:translateY(-1px);filter:brightness(1.06)}
-.gb.wa{background:linear-gradient(180deg,#6fe09a,#2fb864 47%,#14883f 50%,#12793a);box-shadow:0 4px 0 #0a5a2b,0 7px 10px rgba(10,90,43,.3)}
-.gb.vb{background:linear-gradient(180deg,#a99cff,#7a67f5 47%,#5a45d6 50%,#523ec8);box-shadow:0 4px 0 #35268f,0 7px 10px rgba(53,38,143,.3)}
-.gb.tel{background:linear-gradient(180deg,rgba(70,98,160,.95),rgba(28,43,75,.96) 55%,rgba(16,26,48,.98));box-shadow:0 4px 0 #0c1424,0 7px 10px rgba(12,20,36,.3)}
-.gb.sm{min-height:44px;padding:0 14px;font-size:13px}
-
-/* окно «Связаться» */
-dialog.sh{border:0;border-radius:18px;padding:0;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;color:#1a1a1a;background:#fff;box-shadow:0 20px 60px rgba(14,24,48,.45)}
-dialog.sh::backdrop{background:rgba(14,24,48,.62)}
-.sh-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px 6px}
-.sh-h h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:#1C2B4B;line-height:1.1}
-.sh-x{width:44px;height:44px;border-radius:12px;border:0;background:#EDF1F7;color:#1C2B4B;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.sh-b{padding:0 20px 20px}
-.sh-topic{display:inline-flex;align-items:center;min-height:28px;padding:0 10px;border-radius:6px;background:#EDF1F7;color:#33405A;font-size:13px;font-weight:700}
-.sh-note{margin-top:10px;font-size:13px;color:#5b6273;line-height:1.5}
-.sh textarea{display:block;width:100%;min-height:104px;margin-top:10px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.5;border:1.5px solid #D8D2C2;border-radius:10px;resize:vertical;color:#1a1a1a}
-.sh textarea:focus{outline:3px solid #cfd8e8;border-color:#1C2B4B}
-.sh-cp{margin-top:8px;min-height:44px;padding:0 14px;border:1.5px solid #A9B6C8;border-radius:10px;background:#fff;color:#1C2B4B;font:700 14px 'Inter',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
-.sh-who{margin-top:14px;display:grid;gap:10px}
-.sh-p{border:1px solid #E4DDD0;border-left:5px solid #A9B6C8;border-radius:12px;padding:12px 14px}
-.sh-pn{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:#1C2B4B;line-height:1.1}
-.sh-pt{font-size:15px;color:#2b3140;margin-top:2px}
-.sh-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.sh-vb{margin-top:10px;font-size:12px;color:#5b6273}
-@media(max-width:640px){dialog.sh{margin:auto auto 0;width:100%;max-width:100%;max-height:92vh;border-radius:18px 18px 0 0}.sh-act .gb{flex:1 1 30%}}
-
-/* кнопка «Согласовать показ» в карточке */
-.btn.ask{margin-top:10px;width:100%;gap:8px;background:linear-gradient(180deg,#fff,#EDF1F7);color:#1C2B4B;border:1.5px solid #A9B6C8;box-shadow:0 5px 12px rgba(123,136,156,.28),inset 0 1px 0 #fff;font-family:'Inter',sans-serif;cursor:pointer}
-.btn.ask::before{display:none}
-.btn.ask:hover{filter:brightness(.97)}
-.btn.ask .ic{width:16px;height:16px;color:#33405A}
-.card .btns+.btn.ask+.ig,.card .btns+.btn.ask+.ig-slot{margin-top:10px}
-
-/* карточки «Инструменты» нажимаемые */
-.tool{cursor:pointer;transition:transform .15s,box-shadow .15s}
-.tool:hover{transform:translateY(-2px);box-shadow:0 2px 6px rgba(28,43,75,.1),0 10px 22px rgba(28,43,75,.1)}
-.tool-go{display:inline-flex;align-items:center;gap:4px;margin-top:12px;font-size:13px;font-weight:700;color:#1C2B4B}
-.tool-go .ic{width:14px;height:14px}
-.tool .chip{margin-top:12px}
-.tool .tool-s+.chip{margin-top:12px}
-.tool-body{margin-bottom:0}
-.tool{min-height:0}
-.tool .chip{align-self:flex-start}
-.tools-note{font-size:13px;color:#5b6273;margin-top:8px}
-
-/* гарантии и три формата */
-.gar{display:grid;grid-template-columns:1fr 1fr;margin-top:34px;background:#FAF7F2;border:1px solid #EDE7DC;border-radius:8px}
-.gar>div{display:flex;align-items:center;gap:14px;padding:16px 22px}
-.gar>div+div{border-left:1px solid #EDE7DC}
-.gar .ic{width:26px;height:26px;color:#1C2B4B}
-.gar b{display:block;font-size:15px;color:#1C2B4B}
-.gar span.t{display:block;font-size:13px;color:#5b6273;margin-top:2px}
-.fm-head{margin-top:44px}
-.fm-head .eyebrow{display:block}
-.fm-t{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:#1C2B4B;margin-top:6px;line-height:1.1}
-.fm-sub{font-size:14px;color:#5b6273;margin-top:6px}
-.fm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;align-items:start}
-.fm-c{display:flex;flex-direction:column;text-align:left;width:100%;padding:0;background:#fff;border:1.5px solid #E4DDD0;border-radius:8px;overflow:hidden;cursor:pointer;color:inherit;font:inherit;box-shadow:0 1px 3px rgba(28,43,75,.08),0 6px 18px rgba(28,43,75,.05);position:relative;scroll-margin-top:64px}
-.fm-c:hover{border-color:#A9B6C8}
-.fm-c img{width:100%;height:auto;aspect-ratio:1254/418;object-fit:cover;display:block}
-.fm-tx{display:flex;flex-direction:column;gap:3px;padding:14px 46px 16px 16px}
-.fm-ti{font-size:16px;font-weight:700;color:#1C2B4B;line-height:1.3}
-.fm-ca{font-size:13px;color:#5b6273;line-height:1.4}
-.fm-ch{position:absolute;right:14px;bottom:42px;color:#33405A;transition:transform .15s}
-.fm-c[aria-expanded="true"]{border-color:#1C2B4B;box-shadow:0 0 0 1px #1C2B4B}
-.fm-c[aria-expanded="true"] .fm-ch{transform:rotate(180deg)}
-.fm-p{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;background:#fff;border:1px solid #E4DDD0;border-radius:8px;padding:22px;box-shadow:0 1px 3px rgba(28,43,75,.08)}
-.fm-p[hidden]{display:none}
-.fm-pt{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:#1C2B4B;margin-bottom:16px;line-height:1.15}
-.fm-cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.fm-col{border-top:2px solid #A9B6C8;padding-top:12px}
-.fm-col h4{font-size:15px;color:#1C2B4B;margin-bottom:5px}
-.fm-col p{font-size:14px;color:#4a5164;line-height:1.55}
-.fm-side{background:#EDF1F7;border-radius:8px;padding:16px 18px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-.fm-side h4{display:flex;align-items:center;gap:8px;font-size:16px;color:#1C2B4B;margin-bottom:6px}
-.fm-side p{font-size:14px;color:#33405A;line-height:1.55}
-.fm-side p+p{margin-top:6px}
-.fm-side .btn{width:100%;cursor:pointer;font-family:'Inter',sans-serif}
-@media(max-width:900px){
- .fm{grid-template-columns:minmax(0,1fr);gap:10px}
- .fm-c{flex-direction:row;align-items:stretch}
- .fm-c img{width:92px;min-width:92px;aspect-ratio:auto;height:auto;min-height:72px;align-self:stretch}
- .fm-tx{flex:1;min-width:0;justify-content:center;padding:12px 38px 12px 14px}
- .fm-ch{bottom:auto;top:50%;margin-top:-9px;right:12px}
- .fm-p{grid-template-columns:minmax(0,1fr);padding:16px;gap:14px}
- .fm-pt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
- .fm-cols{grid-template-columns:minmax(0,1fr);gap:14px}
- .fm-col{border-top:0;padding-top:0}
- .gar{grid-template-columns:1fr}
- .gar>div+div{border-left:0;border-top:1px solid #EDE7DC}
- .fm-t{font-size:26px}
-}
-
-/* видео и QR */
-.cta-link-box .ic{width:16px;height:16px;stroke:#14233f}
-@media(max-width:900px){.cta-right.qr-desk{display:none}}
-
-/* подвал: контакты в мессенджерах */
-.f-person{margin-bottom:16px}
-.f-person .f-name{font-size:16px}
-.f-person a.f-phone{display:inline-block;font-size:19px;font-weight:600;color:#fff;margin-top:2px}
-.f-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.f-soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.f-soc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.45);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06));color:#fff;font-size:13px;font-weight:700}
-.f-soc a:hover{background:rgba(255,255,255,.2)}
-.f-mail{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#fff;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:640px){.footer{padding-bottom:84px}}
-@media(prefers-reduced-motion:reduce){.fab,.tool,.gb{transition:none}}
-.tag{font-size:12px}
-.usp-label{overflow-wrap:anywhere}
-@media(max-width:380px){.usp-item{flex:0 0 50%!important}}
 </style>
 <link rel="alternate" hreflang="ru" href="https://optimus-estate.github.io/general/"/><link rel="alternate" hreflang="bg" href="https://optimus-estate.github.io/general-bg/"/><link rel="alternate" hreflang="en" href="https://optimus-estate.github.io/general-en/"/><link rel="alternate" hreflang="pl" href="https://optimus-estate.github.io/general-pl/"/><link rel="alternate" hreflang="de" href="https://optimus-estate.github.io/general-de/"/>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4.1A8.5 8.5 0 1 1 8.2 19z"/><path d="M9.2 8.2c-.4 2.9 2.6 6 5.6 6.2l1.3-1.5-2-1-.9.9c-.9-.3-2-1.4-2.3-2.3l.9-.9-1-2z"/></symbol><symbol id="i-vb" viewBox="0 0 24 24"><path d="M5 7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-3l-3.2 3.6V16H8a3 3 0 0 1-3-3z"/><path d="M9.4 8c0 2.4 2.2 4.4 4.6 4.4l1.1-1.1-1.7-1-.7.7c-.6-.2-1.3-.9-1.5-1.5l.7-.7-1-1.7z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.6"/><circle cx="12" cy="12" r="3.7"/><path d="M16.9 7.1h.01"/></symbol><symbol id="i-yt" viewBox="0 0 24 24"><rect x="3" y="5.8" width="18" height="12.4" rx="3.6"/><path d="M10.4 9.4v5.2l4.4-2.6z"/></symbol><symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.8 20v-7h2.4l.4-2.9h-2.8V8.3c0-.8.3-1.4 1.5-1.4h1.4V4.3c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2.3H8.7V13h2.4v7z"/></symbol><symbol id="i-tgc" viewBox="0 0 24 24"><path d="M21 4.2L3.4 11l5.9 2.2L11.4 20l3-3.9 4.6 3.4z"/><path d="M9.3 13.2L21 4.2"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4H5.5A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 8.8h7M8.5 12h4.5"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13.5 6.5L19 12l-5.5 5.5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5l7 2.7v5.3c0 4.3-2.9 7.4-7 9-4.1-1.6-7-4.7-7-9V6.2z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.6"/></symbol><symbol id="i-euro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.4 9.2a4 4 0 1 0 0 5.6M7.8 11h5.4M7.8 13.2h5.4"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 4h2.7l1.4 3.8-1.8 1.2a10.5 10.5 0 0 0 5.1 5.1l1.2-1.8 3.8 1.4v2.7a1.9 1.9 0 0 1-2 1.9A13.5 13.5 0 0 1 4.7 6a1.9 1.9 0 0 1 1.9-2z"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol></svg>
-
 
 <section class="hero">
-  <div class="hero-in"><nav class="lang-sw" aria-label="Language"><b>RU</b><a href="https://optimus-estate.github.io/general-bg/" hreflang="bg">BG</a><a href="https://optimus-estate.github.io/general-en/" hreflang="en">EN</a><a href="https://optimus-estate.github.io/general-pl/" hreflang="pl">PL</a><a href="https://optimus-estate.github.io/general-de/" hreflang="de">DE</a></nav>
-    <div class="brand"><img src="g/logo.png" alt="OPTIMUS ESTATE" class="hero-logo"/><div><div class="brand-name">Optimus Estate</div><div class="brand-sub">Инвестиционная компания</div></div></div>
-    <div><span class="badge-h">Только для партнёров</span></div>
-    <h1>Эксклюзивная недвижимость на побережье Болгарии</h1>
-    <p>Наши объекты не публикуются на открытых площадках (alo.bg и др.) — это право остаётся за вами. <b>Клиент закрепляется за вами при первом осмотре.</b></p>
+  <div class="hero-in">
+    <div class="top">
+      <div class="brand"><img src="logo.png" alt="OPTIMUS ESTATE" class="hero-logo"/><div><div class="brand-name">Optimus Estate</div><div class="brand-sub">Инвестиционна компания</div></div></div>
+      <nav class="lang-sw" aria-label="Language"><a href="https://optimus-estate.github.io/general/" hreflang="ru">RU</a><b aria-current="true">BG</b><a href="https://optimus-estate.github.io/general-en/" hreflang="en">EN</a><a href="https://optimus-estate.github.io/general-pl/" hreflang="pl">PL</a><a href="https://optimus-estate.github.io/general-de/" hreflang="de">DE</a></nav>
+    </div>
+    <div><span class="badge-h">Само за партньори</span></div>
+    <h1>Ексклузивни имоти на българското Черноморие</h1>
+    <p>Нашите имоти не се публикуват на отворени платформи (alo.bg и др.) — това право остава за вас. <b>Клиентът се закрепва за вас при първия оглед.</b></p>
     <div class="hero-btns">
-      <a href="#objects" class="hb">Смотреть объекты</a>
-      <a href="https://optimus-estate.github.io/presentation-forma.ru/" target="_blank" class="hb ghost">Стать партнёром</a>
+      <a href="#objects" class="hb">Вижте имотите</a>
+      <a href="https://optimus-estate.github.io/presentation-forma.bg/" target="_blank" class="hb ghost">Станете партньор</a>
     </div>
   </div>
 </section>
 
-<div class="usp-strip"><div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke="#1C2B4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="4"/><circle cx="22" cy="10" r="4"/><path d="M4 26c0-4 3.6-7 8-7h8c4.4 0 8 3 8 7"/></svg><span class="usp-label">Работаем только через партнеров</span></div><div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke="#1C2B4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 10v2m0 8v2M13 13.5c0-1.4 1.3-2.5 3-2.5s3 1.1 3 2.5c0 2.5-3 3-3 5m0 1h.01"/></svg><span class="usp-label">Прямые цены от застройщика</span></div><div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke="#1C2B4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="22" height="18" rx="2"/><path d="M21 5v4M11 5v4M5 15h22"/><path d="M11 20h4m-4 4h2"/></svg><span class="usp-label">Объекты с готовыми документами и полное сопровождение сделки</span></div><div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke="#1C2B4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5l2.8 7.8H27l-6.5 4.8 2.5 7.7L16 21l-7 4.3 2.5-7.7L5 12.8h8.2z"/></svg><span class="usp-label">Эксклюзивные продажи</span></div><div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke="#1C2B4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27V13l10-8 10 8v14"/><path d="M12 27v-7h8v7"/><path d="M6 27h20"/></svg><span class="usp-label">Личные инвестиционные проекты</span></div></div>
+<div class="usp-strip">
+  <div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="4"/><circle cx="22" cy="10" r="4"/><path d="M4 26c0-4 3.6-7 8-7h8c4.4 0 8 3 8 7"/></svg><span class="usp-label">Работим само чрез партньори</span></div>
+  <div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 10v2m0 8v2M13 13.5c0-1.4 1.3-2.5 3-2.5s3 1.1 3 2.5c0 2.5-3 3-3 5m0 1h.01"/></svg><span class="usp-label">Директни цени от строител</span></div>
+  <div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="22" height="18" rx="2"/><path d="M21 5v4M11 5v4M5 15h22"/><path d="M11 20h4m-4 4h2"/></svg><span class="usp-label">Имоти с готови документи и пълно съдействие при сделката</span></div>
+  <div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5l2.8 7.8H27l-6.5 4.8 2.5 7.7L16 21l-7 4.3 2.5-7.7L5 12.8h8.2z"/></svg><span class="usp-label">Ексклузивни продажби</span></div>
+  <div class="usp-item"><svg class="usp-icon" viewBox="0 0 32 32" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27V13l10-8 10 8v14"/><path d="M12 27v-7h8v7"/><path d="M6 27h20"/></svg><span class="usp-label">Собствени инвестиционни проекти</span></div>
+</div>
 
-<nav class="snav" aria-label="Разделы страницы"><a href="#objects">Объекты</a><a href="#tools">Инструменты</a><a href="#how">Как работаем</a><a href="#contacts">Контакты</a><button type="button" class="snav-cta" data-open-sheet><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Связаться</button></nav>
 <section class="sec" id="objects">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="section-title">Эксклюзивные проекты</div><div class="section-subtitle">В лучших локациях побережья</div></div>
+      <div><h2 class="section-title">Ексклузивни проекти</h2><div class="section-subtitle">В най-добрите локации на крайбрежието</div></div>
       <a href="https://airtable.com/app4flQF8p47DvF7v/shr9xS2MU8pricfTu" target="_blank" class="btn-price">
-        <svg class="btn-price-icon" viewBox="0 0 24 24" fill="none" stroke="#A9B6C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="15" y2="16"/></svg>
-        <span class="btn-price-divider"></span><span class="btn-price-text">Общий прайс</span>
+        <svg class="btn-price-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="15" y2="16"/></svg>
+        <span class="btn-price-text">Обща ценова листа</span>
         <svg class="btn-price-arrow" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
     </div>
     <div class="grid">
 
     <article class="card apollon">
-      <div class="ph"><img src="g/apollon.jpg" alt="Аполлон" loading="lazy"/></div>
+      <div class="ph"><img src="apollon.jpg" alt="Аполон" loading="lazy"/></div>
       <div class="cb">
-        <div class="ct"><div><h3>Аполлон</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Равда, Несебр</div></div><span class="badge top">Комиссия сверху</span></div>
-        <ul><li>Семейный комплекс у моря, тихий район</li><li>Отличный сезонный арендный спрос</li><li>Студии, 1, 2 и 3 спальни</li></ul>
-        <div class="offer"><div class="lbl">Можно предложить клиенту</div><div class="tags"><span class="tag">Управление недвижимостью</span><span class="tag">Ремонт и меблировка</span></div></div>
-        <div class="fee"><span>Такса поддержки</span><b>12 - 14 €/м²</b></div>
-        <div class="btns"><a href="https://optimus-estate.github.io/apollon/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrOfWUrVA1HO54K1/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Прайс</a></div><button type="button" class="btn ask" data-ask-project="Аполлон"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Согласовать показ</button><div class="ig ig-slot">&nbsp;</div>
+        <div class="ct"><h3>Аполон</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Равда, Несебър</div></div>
+        <ul><li>Семеен комплекс до морето, тих район</li><li>Отлично сезонно търсене под наем</li><li>Студиа, 1, 2 и 3 спални</li></ul>
+        <div class="offer"><div class="lbl">Може да предложите на клиента</div><div class="tags"><span class="tag">Управление на имоти</span><span class="tag">Ремонт и обзавеждане</span></div></div>
+        <div class="terms"><dl><div class="com"><dt>Комисиона</dt><dd>Отгоре</dd></div><div><dt>Такса поддръжка</dt><dd>12 - 14 €/кв.м</dd></div></dl></div>
+        <div class="btns"><a href="https://optimus-estate.github.io/apollon.bg/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrOfWUrVA1HO54K1/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Ценова листа</a></div><div class="ig-slot" aria-hidden="true"></div>
       </div>
     </article>
     <article class="card tarsis">
-      <div class="ph"><img src="g/tarsis.jpg" alt="Тарсис" loading="lazy"/></div>
+      <div class="ph"><img src="tarsis.jpg" alt="Тарсис" loading="lazy"/></div>
       <div class="cb">
-        <div class="ct"><div><h3>Тарсис</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Солнечный берег</div></div><span class="badge top">Комиссия сверху</span></div>
-        <ul><li>Курортный комплекс с высокой доходностью</li><li>Бассейны, рестораны, SPA, фитнес</li><li>Студии, 1 и 2 спальни</li></ul>
-        <div class="offer"><div class="lbl">Можно предложить клиенту</div><div class="tags"><span class="tag fill">Гарантированная аренда</span><span class="tag">Управление недвижимостью</span><span class="tag">Ремонт и меблировка</span></div></div>
-        <div class="fee"><span>Такса поддержки</span><b>16,80 €/м²</b></div>
-        <div class="btns"><a href="https://optimus-estate.github.io/tarsis/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrA938t57aTDfK68/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Прайс</a></div><button type="button" class="btn ask" data-ask-project="Тарсис"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Согласовать показ</button><div class="ig ig-slot">&nbsp;</div>
+        <div class="ct"><h3>Тарсис</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Слънчев бряг</div></div>
+        <ul><li>Курортен комплекс с висока доходност</li><li>Басейни, ресторанти, SPA, фитнес</li><li>Студиа, 1 и 2 спални</li></ul>
+        <div class="offer"><div class="lbl">Може да предложите на клиента</div><div class="tags"><span class="tag fill">Гарантиран наем</span><span class="tag">Управление на имоти</span><span class="tag">Ремонт и обзавеждане</span></div></div>
+        <div class="terms"><dl><div class="com"><dt>Комисиона</dt><dd>Отгоре</dd></div><div><dt>Такса поддръжка</dt><dd>16,80 €/кв.м</dd></div></dl></div>
+        <div class="btns"><a href="https://optimus-estate.github.io/tarsis.bg/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrA938t57aTDfK68/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Ценова листа</a></div><div class="ig-slot" aria-hidden="true"></div>
       </div>
     </article>
     <article class="card belle">
-      <div class="ph"><img src="g/belleair.jpg" alt="Belle Air" loading="lazy"/></div>
+      <div class="ph"><img src="belleair.jpg" alt="Belle Air" loading="lazy"/></div>
       <div class="cb">
-        <div class="ct"><div><h3>Belle Air</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Святой Влас</div></div><span class="badge in">10% в цене</span></div>
-        <ul><li>Премиальный образ жизни</li><li>Качественное строительство</li><li>Спокойный и престижный район</li></ul>
-        <div class="offer"><div class="lbl">Можно предложить клиенту</div><div class="tags"><span class="tag fill">Гарантированная аренда</span><span class="tag">Управление недвижимостью</span><span class="tag">Ремонт и меблировка</span></div></div>
-        <div class="fee"><span>Такса поддержки</span><b>9 €/м²</b></div>
-        <div class="btns"><a href="https://optimus-estate.github.io/belle-air.ru/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrVvkghdvcsk604b/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Прайс</a></div><button type="button" class="btn ask" data-ask-project="Belle Air"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Согласовать показ</button><a class="ig" href="https://www.instagram.com/belleair_svetivlas?utm_source=qr" target="_blank"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="#7B889C" stroke="none"/></svg>Смотреть в Instagram</a>
+        <div class="ct"><h3>Belle Air</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Свети Влас</div></div>
+        <ul><li>Луксозен начин на живот</li><li>Качествено строителство</li><li>Спокоен и престижен район</li></ul>
+        <div class="offer"><div class="lbl">Може да предложите на клиента</div><div class="tags"><span class="tag fill">Гарантиран наем</span><span class="tag">Управление на имоти</span><span class="tag">Ремонт и обзавеждане</span></div></div>
+        <div class="terms"><dl><div class="com"><dt>Комисиона</dt><dd>10% в цената</dd></div><div><dt>Такса поддръжка</dt><dd>9 €/кв.м</dd></div></dl></div>
+        <div class="btns"><a href="https://optimus-estate.github.io/belle-air.bg/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrVvkghdvcsk604b/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Ценова листа</a></div>
+        <a class="ig" href="https://www.instagram.com/belleair_svetivlas?utm_source=qr" target="_blank"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Вижте в Instagram</a>
       </div>
     </article>
     <article class="card pom">
-      <div class="ph"><img src="g/pomorie.jpg" alt="Pomorie Luxury Village" loading="lazy"/></div>
+      <div class="ph"><img src="pomorie.jpg" alt="Pomorie Luxury Village" loading="lazy" style="object-position:30% 60%"/></div>
       <div class="cb">
-        <div class="ct"><div><h3>Pomorie Luxury Village</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Поморие</div></div><span class="badge in">3% в цене + сверху</span></div>
-        <ul><li>Премиальные дома с собственными участками</li><li>Тихий и престижный район</li><li>Для круглогодичного проживания</li></ul>
-        <div class="offer"><div class="lbl">Можно предложить клиенту</div><div class="tags"><span class="tag">Управление недвижимостью</span><span class="tag">Ремонт и меблировка</span></div></div>
-        <div class="fee"><span>Формат</span><b>Без таксы поддержки</b></div>
-        <div class="btns"><a href="https://optimus-estate.github.io/pomorie.ru/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrnfLx6VbdRji0tP" target="_blank" class="btn line">Прайс</a></div><button type="button" class="btn ask" data-ask-project="Pomorie Luxury Village"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Согласовать показ</button><a class="ig" href="https://www.instagram.com/pomorieluxuryvillage/" target="_blank"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="#7B889C" stroke="none"/></svg>Смотреть в Instagram</a>
+        <div class="ct"><h3>Pomorie Luxury Village</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Поморие</div></div>
+        <ul><li>Просторни къщи със собствен двор</li><li>Тих и престижен район</li><li>Подходящо за целогодишно обитаване</li></ul>
+        <div class="offer"><div class="lbl">Може да предложите на клиента</div><div class="tags"><span class="tag">Управление на имоти</span><span class="tag">Ремонт и обзавеждане</span></div></div>
+        <div class="terms"><dl><div class="com"><dt>Комисиона</dt><dd>3% в цената + отгоре</dd></div><div><dt>Формат</dt><dd>Без такса поддръжка</dd></div></dl></div>
+        <div class="btns"><a href="https://optimus-estate.github.io/pomorie-bg/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrnfLx6VbdRji0tP" target="_blank" class="btn line">Ценова листа</a></div>
+        <a class="ig" href="https://www.instagram.com/pomorieluxuryvillage/" target="_blank"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Вижте в Instagram</a>
       </div>
     </article>
     <article class="card central">
-      <div class="ph"><img src="g/centralpark.jpg" alt="Central Park" loading="lazy"/></div>
+      <div class="ph"><img src="centralpark.jpg" alt="Central Park" loading="lazy"/></div>
       <div class="cb">
-        <div class="ct"><div><h3>Central Park</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Бургас</div></div><span class="badge top">Комиссия сверху</span></div>
-        <ul><li>Современный комплекс в развивающемся районе</li><li>Комфорт для жизни круглый год</li><li>Развитая инфраструктура рядом</li></ul>
-        <div class="offer"><div class="lbl">Можно предложить клиенту</div><div class="tags"><span class="tag">Управление недвижимостью</span><span class="tag">Ремонт и меблировка</span></div></div>
-        <div class="fee"><span>Такса поддержки</span><b>4,2 €/м²</b></div>
-        <div class="btns"><a href="https://optimus-estate.github.io/central-park.ru/" target="_blank" class="btn pres">Презентация</a><a href="https://airtable.com/app4flQF8p47DvF7v/shrvIqf8UItHoXTLd/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Прайс</a></div><button type="button" class="btn ask" data-ask-project="Central Park"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Согласовать показ</button><div class="ig ig-slot">&nbsp;</div>
+        <div class="ct"><h3>Central Park</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Бургас</div></div>
+        <ul><li>Модерен комплекс в развиващ се район</li><li>Комфорт за живот през цялата година</li><li>Развита инфраструктура наблизо</li></ul>
+        <div class="offer"><div class="lbl">Може да предложите на клиента</div><div class="tags"><span class="tag">Управление на имоти</span><span class="tag">Ремонт и обзавеждане</span></div></div>
+        <div class="terms"><dl><div class="com"><dt>Комисиона</dt><dd>Отгоре</dd></div><div><dt>Такса поддръжка</dt><dd>4,2 €/кв.м</dd></div></dl></div>
+        <div class="btns one"><a href="https://airtable.com/app4flQF8p47DvF7v/shrvIqf8UItHoXTLd/tbl56x9OZb7wZEV4W" target="_blank" class="btn line">Ценова листа</a></div><div class="ig-slot" aria-hidden="true"></div>
       </div>
     </article>
     <article class="card secm">
-      <div class="ph"><img src="g/secondary.jpg" alt="Вторичный рынок" loading="lazy"/></div>
+      <div class="ph"><img src="secondary.jpg" alt="Вторичен пазар" loading="lazy"/></div>
       <div class="cb">
-        <div class="ct"><div><h3>Вторичный рынок</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Разные локации побережья</div></div><span class="badge top">Комиссия сверху</span></div>
-        <ul><li>Готовые апартаменты в курортных локациях</li><li>Подходит для отдыха и аренды</li><li>Студии и апартаменты разных форматов</li></ul>
-        <div class="offer"><div class="lbl">Можно предложить клиенту</div><div class="tags"><span class="tag">Управление недвижимостью</span><span class="tag">Ремонт и меблировка</span></div></div>
-        <div class="fee"><span>Готовность</span><b>Готовые объекты</b></div>
-        <div class="btns one"><a href="https://airtable.com/app4flQF8p47DvF7v/shrN6cqfIJZFu7txU/tbl56x9OZb7wZEV4W" target="_blank" class="btn pres">Прайс</a></div><button type="button" class="btn ask" data-ask-project="Вторичный рынок"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Согласовать показ</button><div class="ig ig-slot">&nbsp;</div>
+        <div class="ct"><h3>Вторичен пазар</h3><div class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Различни локации по крайбрежието</div></div>
+        <ul><li>Готови апартаменти в курортни локации</li><li>Подходящо за почивка и наем</li><li>Студиа и апартаменти с различни формати</li></ul>
+        <div class="offer"><div class="lbl">Може да предложите на клиента</div><div class="tags"><span class="tag">Управление на имоти</span><span class="tag">Ремонт и обзавеждане</span></div></div>
+        <div class="terms"><dl><div class="com"><dt>Комисиона</dt><dd>Отгоре</dd></div><div><dt>Готовност</dt><dd>Готови имоти</dd></div></dl></div>
+        <div class="btns one"><a href="https://airtable.com/app4flQF8p47DvF7v/shrN6cqfIJZFu7txU/tbl56x9OZb7wZEV4W" target="_blank" class="btn pres">Ценова листа</a></div><div class="ig-slot" aria-hidden="true"></div>
       </div>
     </article>
     </div>
 
-    <div class="head" id="tools" style="margin-top:72px">
-      <div><div class="eyebrow">Дополнительные возможности</div><h2 class="h2">Инструменты для ваших продаж</h2><p class="tools-note">Клиент — готовый доход и решение под ключ, вам — быстрее закрытая сделка.</p></div>
+    <div class="head" style="margin-top:72px">
+      <div><div class="eyebrow">Допълнителни възможности</div><h2 class="h2">Инструменти за вашите продажби</h2><p>За клиента — готов доход и решение до ключ, за вас — по-бързо затворена сделка.</p></div>
     </div>
     <div class="tools">
-      <div class="tool" role="button" tabindex="0" data-topic="Гарантированная аренда" data-draft="Здравствуйте! Хочу уточнить условия гарантированной аренды (Тарсис / Belle Air). Объект — …" aria-label="Гарантированная аренда: обсудить в мессенджере"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div><div class="q">«А окупится ли?»</div><div class="tool-t">— Гарантированная аренда</div><div class="tool-s">Фиксированный доход по договору — независимо от сезона.</div><span class="chip">Тарсис · Belle Air</span><span class="tool-go">Обсудить в мессенджере <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></span></div>
-      <div class="tool" role="button" tabindex="0" data-topic="Управление недвижимостью" data-draft="Здравствуйте! Клиент хочет передать недвижимость в управление. Объект — …" aria-label="Управление недвижимостью: обсудить в мессенджере"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></svg></div><div class="q">«Я не смогу приезжать»</div><div class="tool-t">— Управление недвижимостью</div><div class="tool-s">Полный сервис и отчёты — клиенту не нужно быть на месте.</div><span class="chip">Все объекты</span><span class="tool-go">Обсудить в мессенджере <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></span></div>
-      <div class="tool" role="button" tabindex="0" data-topic="Ремонт и меблировка" data-draft="Здравствуйте! Клиенту нужен ремонт и меблировка. Объект — … Пожелания — …" aria-label="Ремонт и меблировка: обсудить в мессенджере"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="14" height="6" rx="1"/><path d="M17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div><div class="q">«Квартира не готова к жизни»</div><div class="tool-t">— Ремонт и меблировка</div><div class="tool-s">Готовые решения под ключ — квартира готова к жизни или сдаче.</div><span class="chip">По запросу</span><span class="tool-go">Обсудить в мессенджере <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></span></div>
-      <div class="tool" role="button" tabindex="0" data-topic="Юридическое сопровождение" data-draft="Здравствуйте! Клиенту нужно юридическое сопровождение сделки. Вопрос — …" aria-label="Юридическое сопровождение: обсудить в мессенджере"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6"/></svg></div><div class="q">«Боюсь сложностей с документами»</div><div class="tool-t sm">— Юридическое сопровождение</div><div class="tool-s">Проверка, подготовка документов и сопровождение сделки.</div><span class="chip">Все объекты</span><span class="tool-go">Обсудить в мессенджере <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></span></div>
+      <div class="tool"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div><div class="q">«Ще се изплати ли?»</div><div class="tool-t">Гарантиран наем</div><div class="tool-s">Фиксиран доход по договор — независимо от сезона.</div><span class="chip">Тарсис · Belle Air</span></div>
+      <div class="tool"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></svg></div><div class="q">«Няма да мога да пътувам»</div><div class="tool-t">Управление на имоти</div><div class="tool-s">Пълно обслужване и отчети — клиентът не е нужно да е на място.</div><span class="chip">Всички имоти</span></div>
+      <div class="tool"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="14" height="6" rx="1"/><path d="M17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div><div class="q">«Апартаментът не е готов за живеене»</div><div class="tool-t">Ремонт и обзавеждане</div><div class="tool-s">Готови решения до ключ — апартаментът е готов за живеене или наем.</div><span class="chip">При запитване</span></div>
+      <div class="tool"><div class="tool-ic"><svg class="ico" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6"/></svg></div><div class="q">«Страхувам се от трудности с документите»</div><div class="tool-t">Юридическо съдействие</div><div class="tool-s">Проверка, подготовка на документи и съдействие при сделката.</div><span class="chip">Всички имоти</span></div>
     </div>
   </div>
 </section>
 
 <section class="sec white" id="how">
   <div class="wrap">
-    <div class="eyebrow">Простой и прозрачный процесс</div>
-    <h2 class="h2">Как мы работаем с партнёрами</h2>
+    <div class="eyebrow">Прост и прозрачен процес</div>
+    <h2 class="h2">Как работим с партньори</h2>
     <div class="steps">
-      <div class="step"><div class="sn">01</div><div class="st">Связываетесь с нами</div><div class="ss">Оставляете запрос на сотрудничество</div></div>
-      <div class="step"><div class="sn">02</div><div class="st">Получаете наличие</div><div class="ss">Актуальные цены, прайсы и презентации</div></div>
-      <div class="step"><div class="sn">03</div><div class="st">Подбираете объект</div><div class="ss">Под запрос вашего клиента</div></div>
-      <div class="step"><div class="sn">04</div><div class="st">Бронь и юрист</div><div class="ss">Бронирование и юридическое сопровождение</div></div>
-      <div class="step"><div class="sn">05</div><div class="st">Сделка</div><div class="ss">С гарантированной защитой вашей комиссии</div></div>
-      <div class="step dark"><div class="sn">06</div><div class="st">Ремонт и аренда <span class="new">НОВОЕ</span></div><div class="ss">Сопровождаем клиента после сделки</div></div>
-      <div class="step"><div class="sn">07</div><div class="st">Бонусы</div><div class="ss">Бонусная программа для партнёров</div></div>
+      <div class="step"><div class="sn">1</div><div class="st">Свързвате се с нас</div><div class="ss">Оставяте запитване за сътрудничество</div></div>
+      <div class="step"><div class="sn">2</div><div class="st">Получавате наличност</div><div class="ss">Актуални цени, ценови листи и презентации</div></div>
+      <div class="step"><div class="sn">3</div><div class="st">Избирате имот</div><div class="ss">Според заявката на вашия клиент</div></div>
+      <div class="step"><div class="sn">4</div><div class="st">Резервация и юрист</div><div class="ss">Резервация и юридическо съдействие</div></div>
+      <div class="step"><div class="sn">5</div><div class="st">Сделка</div><div class="ss">С гарантирана защита на вашата комисиона</div></div>
+      <div class="step dark"><div class="sn">6</div><div class="st">Ремонт и наем <span class="new">НОВО</span></div><div class="ss">Подкрепяме клиента и след сделката</div></div>
+      <div class="step"><div class="sn">7</div><div class="st">Бонуси</div><div class="ss">Бонус програма за партньори</div></div>
     </div>
-    <div class="gar"><div><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span><b>Клиент закреплён за Вами</b><span class="t">Фиксируем это при первом показе.</span></span></div>
-    <div><svg class="ic" aria-hidden="true"><use href="#i-euro"/></svg><span><b>Гарантируем выплату комиссии</b><span class="t">Условия согласуем с Вами заранее.</span></span></div></div>
-    <div class="fm-head" id="how-formats"><span class="eyebrow">Три формата работы</span><div class="fm-t">Как пройдут показы для Вашего клиента</div><p class="fm-sub">Выберите свой случай, и мы покажем, как организуем процесс.</p></div>
-    <div class="fm" id="fm"></div>
   </div>
 </section>
 
-<!-- ══ CTA ══ -->
 <section class="cta-section">
   <div class="cta-left">
-    <h2 class="cta-headline">Давайте сотрудничать!</h2>
-    <p class="cta-sub">Станьте нашим партнёром и предлагайте<br>клиентам лучшее на побережье Болгарии.</p>
+    <h2 class="cta-headline">Нека си сътрудничим!</h2>
+    <p class="cta-sub">Станете наш партньор и предлагайте на клиентите най-доброто на българското Черноморие.</p>
     <a href="https://youtu.be/vjC142aE-5o" target="_blank" class="cta-link-box">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1C2B4B" stroke-width="2.2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-      <span class="cta-link-text">Смотреть видео</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      <span class="cta-link-text">youtu.be/vjC142aE-5o</span>
     </a>
-    <div class="cta-hint">Видео откроется на YouTube</div>
+    <div class="cta-hint">Натиснете линка, за да гледате видеото</div>
   </div>
-  <div class="cta-right qr-desk">
-    <div class="cta-scan-text">Отсканируйте QR-код<br>чтобы посмотреть</div>
-    <div class="qr-box">
-  <img src="g/qr.png" width="78" height="78" alt="QR код"/>
-</div>
+  <div class="cta-right">
+    <div class="cta-scan-text">Сканирайте QR кода,<br>за да гледате</div>
+    <div class="qr-box"><img src="qr.png" width="112" height="112" alt="QR код"/></div>
   </div>
 </section>
 
-<!-- ══ FOOTER ══ -->
-<footer class="footer" id="contacts">
+<footer class="footer">
   <div>
-    <div class="footer-col-title">По вопросам осмотров и за дополнительной информацией свяжитесь с нами</div>
-    <div class="f-person"><div class="f-name">Александр</div><a class="f-phone" href="tel:+359877692546">+359 87 769 25 46</a><div class="f-act"><a class="gb wa sm" href="https://wa.me/359877692546" target="_blank" rel="noopener noreferrer" aria-label="Написать Александр в WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="gb vb sm" href="viber://chat?number=%2B359877692546" aria-label="Написать Александр в Viber"><svg class="ic" aria-hidden="true"><use href="#i-vb"/></svg>Viber</a></div></div><div class="f-person"><div class="f-name">Василий</div><a class="f-phone" href="tel:+359895176685">+359 89 517 66 85</a><div class="f-act"><a class="gb wa sm" href="https://wa.me/359895176685" target="_blank" rel="noopener noreferrer" aria-label="Написать Василий в WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="gb vb sm" href="viber://chat?number=%2B359895176685" aria-label="Написать Василий в Viber"><svg class="ic" aria-hidden="true"><use href="#i-vb"/></svg>Viber</a></div></div>
+    <div class="footer-col-title">За огледи и допълнителна информация се свържете с нас</div>
+    <div class="f-contact">
+      <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l1.79-1.79a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <div><div class="f-name">Александър</div><div class="f-phone">+359 87 769 25 46</div></div>
+    </div>
+    <div class="f-contact">
+      <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l1.79-1.79a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <div><div class="f-name">Василий</div><div class="f-phone">+359 89 517 66 85</div></div>
+    </div>
   </div>
   <div>
-    <div class="footer-col-title">Почта и соцсети</div>
-    <a class="f-mail" href="mailto:optimusbg@mail.ru">optimusbg@mail.ru</a>
-    <div class="f-soc"><a href="https://www.instagram.com/optimus.estate/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Optimus Estate (новая вкладка)"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a><a href="https://youtu.be/vjC142aE-5o" target="_blank" rel="noopener noreferrer" aria-label="Видео о компании на YouTube (новая вкладка)"><svg class="ic" aria-hidden="true"><use href="#i-yt"/></svg>YouTube</a><a href="https://www.facebook.com/profile.php?id=61595169816039" target="_blank" rel="noopener noreferrer" aria-label="Facebook Optimus Estate (новая вкладка)"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a><a href="https://t.me/optimusestate" target="_blank" rel="noopener noreferrer" aria-label="Telegram-канал Optimus Estate (новая вкладка)"><svg class="ic" aria-hidden="true"><use href="#i-tgc"/></svg>Telegram-канал</a></div>
+    <div class="f-contact">
+      <div class="f-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+      <div><div class="f-label">Нашият имейл:</div><div class="f-val">optimusbg@mail.ru</div></div>
+    </div>
+    <div class="f-contact">
+      <div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+      <div><div class="f-label">Нашият сайт:</div><div class="f-val">https://bolgarskidom.com</div></div>
+    </div>
+    <a href="https://www.instagram.com/optimus.estate?igsh=MTEydXZhZnJlNzRzZg==" target="_blank" class="ig-footer">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#F2B544" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="#F2B544" stroke="none"/></svg>
+      <span class="ig-footer-text">Вижте в Instagram Optimus Estate</span>
+    </a>
   </div>
   <div>
-    <p class="footer-right-text">Если Вы хотите получать от нас информацию, касаемо наших предложений, свяжитесь с нами по телефону или отправьте запрос на email —</p>
+    <p class="footer-right-text">Ако желаете да получавате информация от нас относно нашите оферти, свържете се с нас по телефон или изпратете запитване на имейл —</p>
     <div class="footer-email-accent">optimusbg@mail.ru</div>
   </div>
 </footer>
 
-<button type="button" class="fab" id="fab" data-open-sheet aria-label="Связаться с командой"><svg class="ic" aria-hidden="true" style="width:20px;height:20px"><use href="#i-chat"/></svg>Связаться</button>
-<script>
-(function(){
-'use strict';
-/* ── Контакты команды (адреса мессенджеров из ТЗ) ── */
-var PEOPLE=[
- {n:'Александр',d:'+359 87 769 25 46',tel:'+359877692546',wa:'https://wa.me/359877692546',vb:'viber://chat?number=%2B359877692546'},
- {n:'Василий',d:'+359 89 517 66 85',tel:'+359895176685',wa:'https://wa.me/359895176685',vb:'viber://chat?number=%2B359895176685'}
-];
-function ic(n){return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>';}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-
-/* ── Окно «Связаться с командой» ── */
-var dlg=document.createElement('dialog');
-dlg.className='sh';dlg.setAttribute('aria-labelledby','sh-t');
-dlg.innerHTML='<div class="sh-h"><h3 id="sh-t">Связаться с командой</h3><button type="button" class="sh-x" aria-label="Закрыть">'+ic('x')+'</button></div>'
-+'<div class="sh-b"><span class="sh-topic" id="sh-topic"></span>'
-+'<p class="sh-note">Дополните текст и выберите, кому и в каком мессенджере написать. Сообщение не отправляется автоматически.</p>'
-+'<label class="sr" for="sh-draft">Текст сообщения</label><textarea id="sh-draft" rows="4"></textarea>'
-+'<button type="button" class="sh-cp" id="sh-cp">'+ic('copy')+'Скопировать текст</button><span class="sr" id="sh-cpm" role="status" aria-live="polite"></span>'
-+'<div class="sh-who" id="sh-who"></div>'
-+'<p class="sh-vb">В Viber готовый текст подставить нельзя: нажмите «Скопировать текст» и вставьте его в чат.</p></div>';
-document.body.appendChild(dlg);
-var draft=dlg.querySelector('#sh-draft'),topic=dlg.querySelector('#sh-topic'),who=dlg.querySelector('#sh-who'),cpm=dlg.querySelector('#sh-cpm'),opener=null;
-function fill(){
- var t=encodeURIComponent(draft.value);
- who.innerHTML=PEOPLE.map(function(p){
-  return '<div class="sh-p"><div class="sh-pn">'+p.n+'</div><div class="sh-pt">'+p.d+'</div><div class="sh-act">'
-  +'<a class="gb wa sm" href="'+p.wa+'?text='+t+'" target="_blank" rel="noopener noreferrer">'+ic('wa')+'WhatsApp</a>'
-  +'<a class="gb vb sm" href="'+p.vb+'">'+ic('vb')+'Viber</a>'
-  +'<a class="gb tel sm" href="tel:'+p.tel+'">'+ic('phone')+'Позвонить</a></div></div>';
- }).join('');
-}
-function openSheet(t,text,from){
- opener=from||document.activeElement;
- topic.textContent=t;draft.value=text;cpm.textContent='';fill();
- if(!dlg.open)dlg.showModal();
-}
-draft.addEventListener('input',fill);
-dlg.querySelector('.sh-x').addEventListener('click',function(){dlg.close();});
-dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
-dlg.addEventListener('close',function(){if(opener&&opener.focus)opener.focus();});
-dlg.querySelector('#sh-cp').addEventListener('click',function(){
- var done=function(ok){cpm.textContent=ok?'Текст скопирован':'Не удалось скопировать: выделите текст вручную';};
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(draft.value).then(function(){done(true);},function(){done(false);});}
- else{draft.select();try{done(document.execCommand('copy'));}catch(e){done(false);}}
-});
-
-/* ── Кнопки, открывающие окно ── */
-document.querySelectorAll('[data-open-sheet]').forEach(function(b){
- b.addEventListener('click',function(){openSheet('Общий вопрос','Здравствуйте! Хочу задать вопрос по партнёрской программе Optimus Estate.',b);});
-});
-document.querySelectorAll('[data-ask-project]').forEach(function(b){
- b.addEventListener('click',function(){var n=b.getAttribute('data-ask-project');openSheet('Показ · '+n,'Здравствуйте! Хочу согласовать показ. Проект — '+n+'. Клиент — … Бюджет — … Даты — …',b);});
-});
-document.querySelectorAll('.tool[data-topic]').forEach(function(t){
- var go=function(e){openSheet(t.getAttribute('data-topic'),t.getAttribute('data-draft'),t);};
- t.addEventListener('click',go);
- t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
-});
-
-/* ── Плавающая кнопка: прячем, когда виден подвал ── */
-var fab=document.getElementById('fab'),foot=document.getElementById('contacts');
-if(fab&&foot&&'IntersectionObserver' in window){
- new IntersectionObserver(function(en){fab.classList.toggle('off',en[0].isIntersecting);},{threshold:.05}).observe(foot);
-}
-
-/* ── Липкая навигация: подсветка раздела ── */
-var links=[].slice.call(document.querySelectorAll('.snav a[href^="#"]'));
-var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
-function mark(){
- var y=window.scrollY+90,cur=-1;
- secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top+window.scrollY<=y)cur=i;});
- if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=links.length-1;
- links.forEach(function(a,i){if(i===cur)a.classList.add('on');else a.classList.remove('on');});
-}
-window.addEventListener('scroll',mark,{passive:true});mark();
-
-/* ── Три формата работы ── */
-var FM=[
- {label:'Совместные показы',cap:'Вы уже в Болгарии и приходите с клиентом',title:'Совместный показ в Болгарии',img:'g/how-1.jpg',pos:'46% 50%',
-  before:'Пришлите бюджет, пожелания клиента и удобное время.',
-  take:'Подберём объекты, отправим прайсы и материалы для рекламы. Вместе с Вами проведём показы.',
-  side:'<h4>'+ic('clock')+'После показа</h4><p>Обсудим выбор клиента и при необходимости организуем бронирование.</p>',
-  cta:'Согласовать показ',topic:'Совместный показ',
-  draft:'Здравствуйте! Хочу согласовать совместный показ. Бюджет и пожелания клиента — … Удобная дата и время — …'},
- {label:'Приём клиента',cap:'Клиент приезжает без Вас',title:'Клиент приезжает без Вас',img:'g/how-2.jpg',pos:'44% 50%',
-  before:'Сообщите даты поездки, бюджет и пожелания клиента. Мы согласуем с Вами программу показов.',
-  take:'Встретим клиента, организуем заселение и показы. Сообщим Вам результаты и организуем обратный трансфер.',
-  side:'<h4>'+ic('clock')+'Тур на 3 ночи</h4><p><b>При покупке</b> проживание и трансфер для покупателя бесплатны.</p><p><b>Без покупки</b> проживание и трансфер оплачивает клиент.</p>',
-  cta:'Обсудить приезд клиента',topic:'Приезд клиента',
-  draft:'Здравствуйте! Мой клиент приезжает в Болгарию без меня. Даты поездки — … Бюджет и пожелания — …'},
- {label:'Тур по недвижимости',cap:'Вы приезжаете с клиентом или группой',title:'Вы приезжаете с клиентом или группой',img:'g/how-3.jpg',pos:'64% 50%',
-  before:'Укажите даты, число участников и пожелания каждого покупателя. Вместе составим маршрут.',
-  take:'Организуем встречу, размещение, осмотры объектов и обратный трансфер. Вы участвуете в показах вместе с нами.',
-  side:'<h4>'+ic('clock')+'Тур на 3 ночи</h4><p>При покупке проживание и трансфер для покупателя бесплатны, иначе их оплачивает клиент. <b>Условия для групп согласуем отдельно.</b></p>',
-  cta:'Спланировать тур',topic:'Тур по недвижимости',
-  draft:'Здравствуйте! Хочу обсудить тур по недвижимости. Даты — … Количество участников — … Запросы покупателей — …'}
-];
-var fm=document.getElementById('fm');
-if(fm){
- var mq=window.matchMedia('(max-width:900px)'),user=false,sel=-1;
- fm.innerHTML=FM.map(function(h,i){
-  return '<button type="button" class="fm-c" id="fm-c'+i+'" data-i="'+i+'" aria-expanded="false" aria-controls="fm-p">'
-   +'<img src="'+h.img+'" alt="" width="1254" height="418" loading="lazy" style="object-position:'+h.pos+'"/>'
-   +'<span class="fm-tx"><span class="fm-ti">'+h.label+'</span><span class="fm-ca">'+h.cap+'</span></span>'
-   +'<span class="fm-ch">'+ic('chev').replace('class="ic"','class="ic" style="transform:rotate(90deg)"')+'</span></button>';
- }).join('')+'<section class="fm-p" id="fm-p" role="region" hidden></section>';
- var cards=[].slice.call(fm.querySelectorAll('.fm-c')),panel=fm.querySelector('#fm-p');
- function cur(){return user?sel:(mq.matches?-1:0);}
- function render(scroll){
-  var i=cur(),h=FM[i];
-  cards.forEach(function(c,k){c.setAttribute('aria-expanded',k===i?'true':'false');});
-  if(!h){panel.hidden=true;fm.appendChild(panel);return;}
-  panel.setAttribute('aria-labelledby','fm-c'+i);
-  panel.innerHTML='<div><h3 class="fm-pt">'+h.title+'</h3><div class="fm-cols"><div class="fm-col"><h4>До показа</h4><p>'+h.before+'</p></div><div class="fm-col"><h4>Что мы берём на себя</h4><p>'+h.take+'</p></div></div></div>'
-   +'<aside class="fm-side"><div>'+h.side+'</div><button type="button" class="btn pres" data-cta>'+h.cta+' '+ic('arrow')+'</button></aside>';
-  panel.hidden=false;
-  if(mq.matches)cards[i].after(panel);else fm.appendChild(panel);
-  panel.querySelector('[data-cta]').addEventListener('click',function(e){openSheet(h.topic,h.draft,e.currentTarget);});
-  if(scroll&&mq.matches)requestAnimationFrame(function(){cards[i].scrollIntoView({block:'start'});});
- }
- cards.forEach(function(c,k){c.addEventListener('click',function(){var c0=cur();user=true;sel=(c0===k)?-1:k;render(true);});});
- (mq.addEventListener?mq.addEventListener('change',function(){render(false);}):mq.addListener(function(){render(false);}));
- render(false);
-}
-})();
-</script>
 </body>
 </html>
