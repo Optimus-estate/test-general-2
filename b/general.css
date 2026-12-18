@@ -139,7 +139,7 @@ a.sm[href*=instagram]{color:var(--mute);font-weight:600}
   .person .btn{grid-column:1/-1}
 }
 @media(max-width:360px){.btns{grid-template-columns:1fr}}
-@media(max-width:440px){
+@media(max-width:520px){
   .top .wrap{gap:8px}
   .brand{gap:8px}
   .brand b{font-size:15px}
@@ -164,3 +164,4 @@ a.sm[href*=instagram]{color:var(--mute);font-weight:600}
 .terms div{flex-wrap:wrap;column-gap:12px;row-gap:2px}
 .terms dt{min-width:0;hyphens:auto}
 .terms dd{margin-left:auto}
+@media(max-width:520px){.brand small{display:none}}
